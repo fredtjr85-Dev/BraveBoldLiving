@@ -22,7 +22,7 @@ export interface SeoConfig {
 }
 
 const organization = {
-  '@type': 'NGO',
+  '@type': 'Organization',
   '@id': `${SITE_URL}/#organization`,
   name: SITE_NAME,
   alternateName: ['Brave Bold Living', 'The Brave Bold Foundation'],
@@ -30,7 +30,7 @@ const organization = {
   logo: DEFAULT_IMAGE,
   image: DEFAULT_IMAGE,
   description:
-    'A faith and wellness platform and 501(c)(3) nonprofit foundation empowering individuals and families affected by Crohn’s, IBS, HS, lupus, and chronic illness to live boldly in faith and courage.',
+    'A faith and wellness platform and community-impact initiative encouraging individuals and families affected by Crohn’s, IBS, HS, lupus, and chronic illness to live boldly in faith and courage.',
   email: 'braveboldliving@gmail.com',
   telephone: '+1-646-319-8847',
   founder: {
@@ -136,7 +136,7 @@ const routeSeo: Record<string, Omit<SeoConfig, 'jsonLd' | 'canonical'>> = {
   '/': {
     title: 'Brave Bold Living & Foundation | Where Faith Meets Fearlessness',
     description:
-      'Brave Bold Living & Foundation is a faith and wellness platform and 501(c)(3) nonprofit empowering people and families affected by Crohn’s, IBS, HS, and chronic illness to live boldly.',
+      'Brave Bold Living & Foundation is a faith and wellness platform and community-impact initiative encouraging people and families affected by Crohn’s, IBS, HS, and chronic illness to live boldly.',
     robots: DEFAULT_ROBOTS,
     type: 'website',
     image: DEFAULT_IMAGE,
@@ -163,7 +163,7 @@ const routeSeo: Record<string, Omit<SeoConfig, 'jsonLd' | 'canonical'>> = {
   '/foundation': {
     title: 'The Brave Bold Foundation | Support for Crohn’s, IBS, HS & Chronic Illness',
     description:
-      'Explore Brave Boxes™, Faith Over Flare™, Brave Steps Forward™, resources, and support for people and families facing Crohn’s disease, IBS, hidradenitis suppurativa, lupus, and chronic illness.',
+      'Explore Brave Bold Foundation initiatives, chronic illness resources, and encouragement for people and families facing Crohn’s disease, IBS, hidradenitis suppurativa, lupus, and chronic illness.',
     robots: DEFAULT_ROBOTS,
     type: 'website',
     image: DEFAULT_IMAGE,
@@ -188,9 +188,9 @@ const routeSeo: Record<string, Omit<SeoConfig, 'jsonLd' | 'canonical'>> = {
     imageAlt: DEFAULT_IMAGE_ALT,
   },
   '/events': {
-    title: 'Brave Bold Living Events | Support Circles, Brave Boxes & Masterclasses',
+    title: 'Brave Bold Living Events | Community Gatherings & Masterclasses',
     description:
-      'Join Brave Bold Living events including Faith Over Flare™ support circles, Brave Boxes™ packing days, and leadership and poise masterclasses.',
+      'Explore Brave Bold Living community gatherings, support-focused events, and leadership and poise masterclasses.',
     robots: DEFAULT_ROBOTS,
     type: 'website',
     image: DEFAULT_IMAGE,
@@ -199,7 +199,7 @@ const routeSeo: Record<string, Omit<SeoConfig, 'jsonLd' | 'canonical'>> = {
   '/contact': {
     title: 'Contact Brave Bold Living & Foundation',
     description:
-      'Contact Brave Bold Living & Foundation for speaking, partnerships, foundation support, Brave Boxes™, services, events, and media inquiries.',
+      'Contact Brave Bold Living & Foundation for speaking, partnerships, foundation inquiries, services, events, and media inquiries.',
     robots: DEFAULT_ROBOTS,
     type: 'website',
     image: DEFAULT_IMAGE,

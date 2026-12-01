@@ -93,7 +93,7 @@ export const FoundationPage: React.FC<{
               <ScrollReveal direction="up" delay={50}>
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brave-500/20 text-sunshine-300 text-xs font-bold uppercase tracking-wider border border-brave-400/30">
                   <Shield className="w-4 h-4 text-sunshine-400" />
-                  <span>501(c)(3) Non-Profit Mission Branch</span>
+                  <span>Community-Impact Initiative</span>
                 </div>
               </ScrollReveal>
 
@@ -111,7 +111,7 @@ export const FoundationPage: React.FC<{
 
               <ScrollReveal direction="up" delay={350}>
                 <p className="text-sm text-stone-300 leading-relaxed">
-                  Founded by <strong>Chrislene Terilus</strong> out of her personal battle with Crohn's disease, our non-profit exists so that no one walks through chronic illness alone. We provide verified autoimmune navigation, free <strong>Brave Boxes™ care packages</strong>, financial assistance guides, and spiritual sanctuary.
+                  Founded by <strong>Chrislene Terilus</strong> out of her personal battle with Crohn's disease, this initiative exists so that no one walks through chronic illness alone. We focus on autoimmune resource navigation, <strong>Brave Boxes™ care package initiatives</strong>, financial assistance information, and spiritual sanctuary.
                 </p>
               </ScrollReveal>
 
@@ -426,7 +426,7 @@ export const FoundationPage: React.FC<{
                 Financial Assistance & Support Directory
               </h2>
               <p className="text-xs sm:text-sm text-stone-600 mt-1">
-                Verified non-profit grant funds, patient assistance programs (PAPs), and free helplines.
+                Grant funds, patient assistance programs (PAPs), and helplines.
               </p>
             </div>
 

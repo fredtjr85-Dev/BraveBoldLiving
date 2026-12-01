@@ -89,7 +89,7 @@ export const AboutPage: React.FC<{
                     <div className="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md p-4 rounded-2xl border border-white/60 shadow-lg flex items-center justify-between">
                       <div>
                         <div className="font-serif font-bold text-sm text-stone-900">Chrislene Terilus</div>
-                        <div className="text-[11px] text-brave-700 font-semibold">Founder, Author & Non-Profit Leader</div>
+                        <div className="text-[11px] text-brave-700 font-semibold">Founder, Author & Community Leader</div>
                       </div>
                       <div className="w-8 h-8 flex items-center justify-center">
                         <LiveButterfly size="sm" variant="teal" flying={true} />
@@ -124,7 +124,7 @@ export const AboutPage: React.FC<{
                 Instead, sitting in hospital rooms with her Bible open, she discovered a divine truth: <em>courage isn't the absence of symptoms—it's the presence of God's unshakable peace in the midst of them.</em>
               </p>
               <p>
-                That revelation became the catalyst for <strong>Brave Bold Living</strong>—a lifestyle brand, supportive community, and non-profit foundation reminding men, women, and mothers that they were <strong>Born to Fly 🦋</strong>.
+                That revelation became the catalyst for <strong>Brave Bold Living</strong>—a lifestyle brand, supportive community, and community-impact foundation initiative reminding men, women, and mothers that they were <strong>Born to Fly 🦋</strong>.
               </p>
             </div>
 
@@ -225,7 +225,7 @@ export const AboutPage: React.FC<{
               Chrislene's Ventures & Pillars
             </h2>
             <p className="text-xs sm:text-sm text-stone-600">
-              Transforming communities through luxury event design, certified health education, and non-profit support.
+              Transforming communities through luxury event design, certified health education, and community support.
             </p>
           </div>
         </ScrollReveal>
@@ -233,9 +233,9 @@ export const AboutPage: React.FC<{
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {[
             {
-              title: "The Brave Bold Foundation 501(c)(3)",
-              tag: "Non-Profit Arm",
-              desc: "Providing Brave Boxes™ care packages, autoimmune education (Crohn's, HS, IBS), and grant assistance for patients and families.",
+              title: "The Brave Bold Foundation",
+              tag: "Community-Impact Initiative",
+              desc: "Encouragement, autoimmune education (Crohn's, HS, IBS), and resource navigation for patients and families.",
               icon: "🛡️",
               link: "/foundation"
             },

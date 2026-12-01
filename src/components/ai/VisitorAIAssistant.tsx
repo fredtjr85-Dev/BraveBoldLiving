@@ -37,7 +37,7 @@ export const VisitorAIAssistant: React.FC<VisitorAIAssistantProps> = ({
     {
       id: 'welcome',
       role: 'assistant',
-      content: `Hello and welcome! 💛 I am your **Brave Guide AI Companion**.\n\nWhether you are managing **Crohn’s, IBS, Hidradenitis Suppurativa (HS)**, looking for **copay assistance grants**, needing prayer and encouragement, or exploring **Brave Boxes™**, I'm here to support you.\n\nHow can I walk alongside you today?`,
+      content: `Hello and welcome! 💛 I am your **Brave Guide AI Companion**.\n\nWhether you are managing **Crohn’s, IBS, Hidradenitis Suppurativa (HS)**, looking for **resource information**, needing prayer and encouragement, or exploring **Brave Boxes™**, I'm here to support you.\n\nHow can I walk alongside you today?`,
       timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
     }
   ]);

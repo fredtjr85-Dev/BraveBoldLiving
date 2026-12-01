@@ -185,7 +185,7 @@ const INITIAL_PAYMENT_AND_MARKETPLACE: PaymentAndMarketplaceSettings = {
 };
 
 const INITIAL_SITE_CONTENT: SiteContentSettings = {
-  announcementBarText: '🦋 Free Brave Boxes™ Care Packages Available for Autoimmune Warriors & Hospital Patients',
+  announcementBarText: '🦋 Brave Bold Living: Faith, Courage, Purpose, Healing',
   announcementBarLink: '/foundation',
   announcementBarEnabled: true,
   heroHeadline: 'Where Faith Meets Fearlessness',

@@ -260,7 +260,7 @@ export const BraveBoxModal: React.FC<BraveBoxModalProps> = ({ isOpen, onClose })
 
             <div className="flex items-center justify-center gap-1.5 text-[11px] text-stone-500 pt-1">
               <ShieldCheck className="w-4 h-4 text-emerald-600" />
-              <span>100% Free & Confidential • Provided by Brave Bold Foundation 501(c)(3)</span>
+              <span>Confidential • Brave Bold Foundation</span>
             </div>
           </div>
         )}

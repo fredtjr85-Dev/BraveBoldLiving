@@ -147,12 +147,12 @@ export const HomePage: React.FC<{
                     <div className="text-xs text-stone-600 font-medium">Published Devotionals</div>
                   </div>
                   <div>
-                    <div className="font-serif text-2xl font-bold text-brave-900">501(c)(3)</div>
-                    <div className="text-xs text-stone-600 font-medium">Non-Profit Mission</div>
+                    <div className="font-serif text-2xl font-bold text-brave-900">Faith</div>
+                    <div className="text-xs text-stone-600 font-medium">Community Mission</div>
                   </div>
                   <div>
-                    <div className="font-serif text-2xl font-bold text-brave-900">100%</div>
-                    <div className="text-xs text-stone-600 font-medium">Free Warrior Boxes</div>
+                    <div className="font-serif text-2xl font-bold text-brave-900">Hope</div>
+                    <div className="text-xs text-stone-600 font-medium">Care & Encouragement</div>
                   </div>
                 </div>
               </ScrollReveal>
@@ -257,7 +257,7 @@ export const HomePage: React.FC<{
               <div className="md:col-span-7 space-y-5">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brave-500/20 text-brave-300 text-xs font-bold uppercase tracking-wider border border-brave-400/30">
                   <ShieldCheck className="w-4 h-4 text-sunshine-400" />
-                  <span>Our 501(c)(3) Non-Profit Arm</span>
+                  <span>Our Community-Impact Initiative</span>
                 </div>
 
                 <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight leading-tight">
@@ -271,19 +271,19 @@ export const HomePage: React.FC<{
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                   <div className="flex items-center gap-2 text-xs text-stone-200">
                     <CheckCircle2 className="w-4 h-4 text-sunshine-400 shrink-0" />
-                    <span>Free Brave Boxes™ Care Packages</span>
+                    <span>Brave Boxes™ Care Package Initiative</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs text-stone-200">
                     <CheckCircle2 className="w-4 h-4 text-sunshine-400 shrink-0" />
-                    <span>Vetted Copay Assistance Guides</span>
+                    <span>Copay Assistance Resource Guides</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs text-stone-200">
                     <CheckCircle2 className="w-4 h-4 text-sunshine-400 shrink-0" />
-                    <span>Faith Over Flare™ Support Circles</span>
+                    <span>Faith Over Flare™ Support Initiative</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs text-stone-200">
                     <CheckCircle2 className="w-4 h-4 text-sunshine-400 shrink-0" />
-                    <span>Emergency Patient Grant Navigation</span>
+                    <span>Patient Resource Navigation</span>
                   </div>
                 </div>
 

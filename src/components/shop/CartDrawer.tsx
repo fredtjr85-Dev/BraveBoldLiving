@@ -98,7 +98,7 @@ export const CartDrawer: React.FC = () => {
                 </div>
                 <h4 className="font-serif text-2xl font-bold text-stone-900">Thank You For Your Order!</h4>
                 <p className="text-xs text-stone-600 max-w-xs mx-auto">
-                  Order <strong>#{orderComplete}</strong> has been received. A portion of every purchase funds our Brave Boxes™ care packages!
+                  Order <strong>#{orderComplete}</strong> has been received. Thank you for supporting Brave Bold Living.
                 </p>
                 <button
                   onClick={() => {
@@ -243,7 +243,7 @@ export const CartDrawer: React.FC = () => {
 
               <div className="flex items-center justify-center gap-1.5 text-[11px] text-stone-500">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
-                <span>Secure SSL checkout • Funds support Brave Boxes™</span>
+                <span>Secure SSL checkout • Thank you for your support</span>
               </div>
             </div>
           )}

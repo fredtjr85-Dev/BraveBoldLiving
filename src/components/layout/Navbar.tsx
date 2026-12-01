@@ -35,17 +35,17 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant, onOpenDonate })
       <div className="bg-gradient-to-r from-brave-950 via-brave-900 to-brave-950 text-white text-xs py-2 px-4 text-center border-b border-brave-700/50 flex items-center justify-center gap-2 relative overflow-hidden">
         <span className="inline-flex items-center gap-1.5 font-semibold text-sunshine-300">
           <Sparkles className="w-3.5 h-3.5 animate-pulse text-sunshine-400" />
-          <span>Brave Bold Foundation 501(c)(3)</span>
+          <span>Brave Bold Foundation</span>
         </span>
         <span className="hidden sm:inline text-brave-300">|</span>
         <span className="hidden sm:inline text-stone-200">
-          Providing free Brave Boxes™ care packages for autoimmune warriors flaring or hospitalized.
+          Encouragement and resources for people navigating chronic illness.
         </span>
         <button
           onClick={onOpenDonate}
           className="ml-2 font-bold text-sunshine-400 hover:text-sunshine-300 underline text-[11px]"
         >
-          Sponsor a Box &rarr;
+          Support the Mission &rarr;
         </button>
       </div>
 
@@ -120,7 +120,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant, onOpenDonate })
                   className="block p-2.5 rounded-xl hover:bg-brave-50 transition-colors"
                 >
                   <div className="font-serif font-bold text-xs text-brave-950">The Brave Bold Foundation</div>
-                  <div className="text-[11px] text-stone-500">501(c)(3) Autoimmune Support Branch</div>
+                  <div className="text-[11px] text-stone-500">Chronic illness support initiative</div>
                 </Link>
                 <Link
                   to="/foundation#autoimmune-resources"
@@ -271,7 +271,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant, onOpenDonate })
               className="p-3 rounded-xl bg-brave-50 text-brave-900 text-xs font-bold flex items-center gap-1"
             >
               <Shield className="w-3.5 h-3.5 text-brave-700" />
-              <span>Foundation 501(c)(3)</span>
+              <span>Foundation</span>
             </Link>
             <Link
               to="/blog"

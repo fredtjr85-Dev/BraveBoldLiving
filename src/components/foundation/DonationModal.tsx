@@ -82,7 +82,7 @@ export const DonationModal: React.FC<DonationModalProps> = ({
 
             <div className="p-4 bg-stone-50 border border-stone-200 rounded-2xl text-left space-y-1.5 text-xs text-stone-700">
               <div className="flex justify-between">
-                <span className="text-stone-500">Tax Receipt #:</span>
+                <span className="text-stone-500">Confirmation #:</span>
                 <span className="font-mono font-bold text-stone-900">{receipt}</span>
               </div>
               <div className="flex justify-between">
@@ -119,7 +119,7 @@ export const DonationModal: React.FC<DonationModalProps> = ({
                   Brave Bold Foundation
                 </h3>
                 <span className="text-xs font-semibold text-emerald-700">
-                  501(c)(3) Non-Profit • Tax-Deductible Giving
+                  Community-Impact Initiative
                 </span>
               </div>
             </div>
@@ -226,7 +226,7 @@ export const DonationModal: React.FC<DonationModalProps> = ({
                   />
                 </div>
                 <div>
-                  <label className="block font-semibold text-stone-700 mb-1">Email (For Tax Receipt) *</label>
+                  <label className="block font-semibold text-stone-700 mb-1">Email (For Confirmation) *</label>
                   <input
                     type="email"
                     required
@@ -275,7 +275,7 @@ export const DonationModal: React.FC<DonationModalProps> = ({
 
             <div className="flex items-center justify-center gap-1.5 text-[11px] text-stone-500">
               <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
-              <span>100% Secure • Instant 501(c)(3) Tax Receipt</span>
+              <span>100% Secure • Confirmation by email</span>
             </div>
           </div>
         )}

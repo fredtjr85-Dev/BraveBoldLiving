@@ -4,7 +4,7 @@ export const FOUNDATION_PROGRAMS: FoundationProgram[] = [
   {
     id: 'brave-boxes',
     name: 'Brave Boxes™',
-    tagline: 'Personalized care packages delivering tangible hope to warriors in treatment.',
+    tagline: 'Care packages designed to offer tangible encouragement during difficult health seasons.',
     description: 'Care packages thoughtfully designed to encourage individuals facing autoimmune flare-ups, hospital stays, surgery, or difficult health transitions.',
     iconName: 'Package',
     features: [
@@ -14,52 +14,52 @@ export const FOUNDATION_PROGRAMS: FoundationProgram[] = [
       'Pharmacy / grocery support gift cards (when funded)',
       'Flare-up management guides & wellness tools'
     ],
-    impactStat: 'Over 1,200+ Brave Boxes delivered to hospitals and homes across the country.',
+    impactStat: 'Focused on encouragement, comfort items, prayer cards, and practical support.',
     image: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80'
   },
   {
     id: 'faith-over-flare',
     name: 'Faith Over Flare™',
-    tagline: 'Compassionate support groups & spiritual sanctuary for autoimmune warriors.',
-    description: 'Monthly virtual and local gatherings providing honest conversation, holistic wellness education, and spiritual strengthening for those living with chronic illness.',
+    tagline: 'Support-circle initiative for honest conversation and spiritual encouragement.',
+    description: 'A support-circle initiative focused on honest conversation, wellness education, and spiritual strengthening for those living with chronic illness.',
     iconName: 'HeartHandshake',
     features: [
-      'Monthly Zoom support circles with guest specialists',
-      'Weekly prayer and breathing reset sessions',
-      'Peer-to-peer warrior mentorship pairings',
-      'Mental health and grief processing workshops'
+      'Virtual support-circle gatherings',
+      'Prayer and breathing reset sessions',
+      'Peer encouragement and mentorship connections',
+      'Mental health and grief support resources'
     ],
-    impactStat: 'Active community of 3,500+ chronic illness warriors connecting regularly.',
+    impactStat: 'Focused on community, encouragement, and faith-based support.',
     image: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80'
   },
   {
     id: 'brave-steps-forward',
     name: 'Brave Steps Forward™',
-    tagline: 'Financial navigation, medication copay assistance, and emergency relief.',
-    description: 'Connecting low-income families and individuals battling high medical deductibles with vetted grant funds, copay cards, and emergency relief assistance.',
+    tagline: 'Resource navigation for medication, copay, and assistance information.',
+    description: 'Helping people find information about grant funds, copay cards, and assistance programs that may help with high medical costs.',
     iconName: 'ShieldCheck',
     features: [
-      '1-on-1 grant application assistance',
-      'Direct directory of copay cards and non-profit assistance funds',
-      'Emergency medical travel stipends (subject to fund availability)',
-      'Insurance appeals & patient rights advocacy'
+      'Grant application information and navigation',
+      'Directory of copay cards and assistance funds',
+      'Information about medical travel assistance options',
+      'Patient rights and insurance appeal resources'
     ],
-    impactStat: 'Helped families unlock over $150,000+ in medication copay & diagnostic relief.',
+    impactStat: 'Focused on resource navigation and practical next steps.',
     image: 'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=800&q=80'
   },
   {
     id: 'still-standing-stories',
     name: 'Still Standing Stories™',
     tagline: 'Amplifying the voices of courage and breaking the stigma of invisible illness.',
-    description: 'A multimedia storytelling project and podcast celebrating resilience, chronicling real patient journeys, and educating healthcare providers on patient-centered empathy.',
+    description: 'A storytelling initiative focused on resilience, patient journeys, and patient-centered empathy.',
     iconName: 'Sparkles',
     features: [
-      'Warrior spotlights on podcast & blog',
-      'Annual Brave Bold Living Gala & Awards',
-      'Educational workshops for churches and workplaces',
-      'Published survivor anthology series'
+      'Story spotlights for blog and podcast concepts',
+      'Community storytelling and encouragement features',
+      'Educational conversations for churches and workplaces',
+      'Resilience stories and encouragement resources'
     ],
-    impactStat: 'Over 250,000+ views and listens spreading awareness of invisible illnesses.',
+    impactStat: 'Focused on storytelling, dignity, and encouragement.',
     image: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80'
   }
 ];

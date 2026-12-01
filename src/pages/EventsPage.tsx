@@ -108,7 +108,7 @@ export const EventsPage: React.FC = () => {
                     </span>
                     <div className="flex items-center gap-1 text-xs font-bold text-stone-500">
                       <Users className="w-3.5 h-3.5" />
-                      <span>{event.attendeesCount} Registered</span>
+                      <span>{event.attendeesCount > 0 ? `${event.attendeesCount} Registered` : 'Community gathering'}</span>
                     </div>
                   </div>
 

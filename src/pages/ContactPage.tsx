@@ -51,7 +51,7 @@ export const ContactPage: React.FC = () => {
 
             <ScrollReveal direction="up" delay={250}>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed">
-                Whether you are looking to book an event, inquire about our non-profit foundation, or simply need prayer and encouragement, our door is always open.
+                Whether you are looking to book an event, inquire about our foundation initiative, or simply need prayer and encouragement, our door is always open.
               </p>
             </ScrollReveal>
           </div>
@@ -102,7 +102,7 @@ export const ContactPage: React.FC = () => {
                     </div>
                     <div>
                       <div className="font-bold text-stone-900">Foundation Branch</div>
-                      <div className="text-xs text-stone-600">Brave Bold Foundation 501(c)(3)</div>
+                      <div className="text-xs text-stone-600">Brave Bold Foundation</div>
                       <div className="text-[11px] text-stone-500 mt-0.5">Supporting Crohn's, IBS, HS & Autoimmune</div>
                     </div>
                   </div>
