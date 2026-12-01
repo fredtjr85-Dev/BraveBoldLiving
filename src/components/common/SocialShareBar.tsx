@@ -28,7 +28,7 @@ export const SocialShareBar: React.FC<SocialShareBarProps> = ({
   const { showToast } = useStore();
   const [copied, setCopied] = useState(false);
 
-  const shareUrl = url || (typeof window !== 'undefined' ? window.location.href : 'https://www.braveboldliving.com');
+  const shareUrl = url || (typeof window !== 'undefined' ? window.location.href : 'https://braveboldliving.com');
   const encodedUrl = encodeURIComponent(shareUrl);
   const encodedTitle = encodeURIComponent(title);
   const encodedText = encodeURIComponent(title + ' — Read on Brave Bold Living: ' + shareUrl);

@@ -8,6 +8,7 @@ import { VisitorAIAssistant } from './components/ai/VisitorAIAssistant';
 import { BraveBoxModal } from './components/foundation/BraveBoxModal';
 import { DonationModal } from './components/foundation/DonationModal';
 import { ToastContainer } from './components/common/Toast';
+import { RouteSeo } from './components/seo/RouteSeo';
 
 import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
@@ -18,6 +19,7 @@ import { ServicesPage } from './pages/ServicesPage';
 import { ShopPage } from './pages/ShopPage';
 import { EventsPage } from './pages/EventsPage';
 import { ContactPage } from './pages/ContactPage';
+import { NotFoundPage } from './pages/NotFoundPage';
 import { AdminLayout } from './pages/admin/AdminLayout';
 import { Sparkles } from 'lucide-react';
 
@@ -31,6 +33,7 @@ const AppContent: React.FC = () => {
 
   return (
     <div className="min-h-screen flex flex-col justify-between">
+      <RouteSeo />
       {!isAdminRoute && (
         <Navbar
           onOpenAssistant={() => setIsAssistantOpen(true)}
@@ -75,16 +78,7 @@ const AppContent: React.FC = () => {
           <Route path="/events" element={<EventsPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/admin" element={<AdminLayout />} />
-          <Route
-            path="*"
-            element={
-              <HomePage
-                onOpenAssistant={() => setIsAssistantOpen(true)}
-                onOpenDonate={() => setIsDonateOpen(true)}
-                onOpenBraveBox={() => setIsBraveBoxOpen(true)}
-              />
-            }
-          />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
       </main>
 
