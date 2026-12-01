@@ -5,7 +5,6 @@ import {
   Heart,
   Mail,
   Phone,
-  Shield,
   Sparkles,
   Send,
   CheckCircle2,
@@ -67,41 +66,36 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* Col 2: Foundation & Autoimmune Navigation (3 cols) */}
+          {/* Col 2: Encouragement & Resources (3 cols) */}
           <div className="lg:col-span-3 space-y-3">
             <div className="font-serif font-bold text-base text-white flex items-center gap-1.5">
-              <Shield className="w-4 h-4 text-brave-400" />
-              <span>Foundation Branch</span>
+              <Heart className="w-4 h-4 text-brave-400" />
+              <span>Encouragement & Resources</span>
             </div>
             <ul className="space-y-2 text-xs text-stone-300">
               <li>
-                <Link to="/foundation" className="hover:text-sunshine-300 transition-colors">
-                  Brave Bold Foundation Hub
+                <Link to="/blog" className="hover:text-sunshine-300 transition-colors">
+                  Faith & Healing Blog
                 </Link>
               </li>
               <li>
-                <Link to="/foundation#autoimmune-resources" className="hover:text-sunshine-300 transition-colors">
-                  Crohn's Disease & IBD Navigator
+                <Link to="/about" className="hover:text-sunshine-300 transition-colors">
+                  About Chrislene
                 </Link>
               </li>
               <li>
-                <Link to="/foundation#autoimmune-resources" className="hover:text-sunshine-300 transition-colors">
-                  Hidradenitis Suppurativa (HS) Guide
+                <Link to="/events" className="hover:text-sunshine-300 transition-colors">
+                  Community Gatherings
                 </Link>
               </li>
               <li>
-                <Link to="/foundation#autoimmune-resources" className="hover:text-sunshine-300 transition-colors">
-                  IBS & Digestive Wellness
+                <Link to="/shop" className="hover:text-sunshine-300 transition-colors">
+                  Faith-Inspired Gifts
                 </Link>
               </li>
               <li>
-                <Link to="/foundation#financial-aid" className="hover:text-sunshine-300 transition-colors">
-                  Prescription Copay Grants & PAPs
-                </Link>
-              </li>
-              <li>
-                <Link to="/foundation" className="hover:text-sunshine-300 transition-colors">
-                  Request a Free Brave Box™
+                <Link to="/contact" className="hover:text-sunshine-300 transition-colors">
+                  Prayer & Encouragement
                 </Link>
               </li>
             </ul>
@@ -151,7 +145,7 @@ export const Footer: React.FC = () => {
               <span>Warrior Newsletter</span>
             </div>
             <p className="text-xs text-stone-300 leading-relaxed">
-              Receive uplifting devotionals, autoimmune insights, and foundation updates straight to your inbox.
+              Receive uplifting devotionals, autoimmune insights, and community updates straight to your inbox.
             </p>
 
             <form onSubmit={handleNewsletterSubmit} className="space-y-2">
@@ -187,7 +181,7 @@ export const Footer: React.FC = () => {
       <div className="border-t border-stone-800 bg-stone-950 py-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-400">
           <div>
-            &copy; {new Date().getFullYear()} Brave Bold Living & The Brave Bold Foundation. All rights reserved.
+            &copy; {new Date().getFullYear()} Brave Bold Living. All rights reserved.
           </div>
 
           <div className="flex items-center gap-4">

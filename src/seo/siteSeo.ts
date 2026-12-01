@@ -1,9 +1,9 @@
 import { INITIAL_BLOG_POSTS } from '../data/blogs';
 
 export const SITE_URL = 'https://braveboldliving.com';
-export const SITE_NAME = 'Brave Bold Living & Foundation';
+export const SITE_NAME = 'Brave Bold Living';
 export const DEFAULT_IMAGE = `${SITE_URL}/logo.png`;
-export const DEFAULT_IMAGE_ALT = 'Brave Bold Living & Foundation logo';
+export const DEFAULT_IMAGE_ALT = 'Brave Bold Living logo';
 export const DEFAULT_ROBOTS = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 export const NOINDEX_ROBOTS = 'noindex, follow';
 
@@ -25,18 +25,18 @@ const organization = {
   '@type': 'Organization',
   '@id': `${SITE_URL}/#organization`,
   name: SITE_NAME,
-  alternateName: ['Brave Bold Living', 'The Brave Bold Foundation'],
+  alternateName: ['Brave Bold Living'],
   url: `${SITE_URL}/`,
   logo: DEFAULT_IMAGE,
   image: DEFAULT_IMAGE,
   description:
-    'A faith and wellness platform and community-impact initiative encouraging individuals and families affected by Crohn’s, IBS, HS, lupus, and chronic illness to live boldly in faith and courage.',
+    'A faith and wellness platform encouraging individuals and families affected by Crohn’s, IBS, HS, lupus, and chronic illness to live boldly in faith and courage.',
   email: 'braveboldliving@gmail.com',
   telephone: '+1-646-319-8847',
   founder: {
     '@type': 'Person',
     name: 'Chrislene Terilus',
-    jobTitle: 'Founder, Brave Bold Living & Foundation',
+    jobTitle: 'Founder, Brave Bold Living',
   },
   contactPoint: {
     '@type': 'ContactPoint',
@@ -59,7 +59,6 @@ const organization = {
     'Chronic illness support',
     'Faith and wellness',
     'Autoimmune support',
-    'Care packages',
     'Patient advocacy',
   ],
 };
@@ -134,9 +133,9 @@ function webPageJsonLd(config: Omit<SeoConfig, 'jsonLd'>, breadcrumbItems?: Arra
 
 const routeSeo: Record<string, Omit<SeoConfig, 'jsonLd' | 'canonical'>> = {
   '/': {
-    title: 'Brave Bold Living & Foundation | Where Faith Meets Fearlessness',
+    title: 'Brave Bold Living | Where Faith Meets Fearlessness',
     description:
-      'Brave Bold Living & Foundation is a faith and wellness platform and community-impact initiative encouraging people and families affected by Crohn’s, IBS, HS, and chronic illness to live boldly.',
+      'Brave Bold Living is a faith and wellness platform encouraging people and families affected by Crohn’s, IBS, HS, and chronic illness to live boldly.',
     robots: DEFAULT_ROBOTS,
     type: 'website',
     image: DEFAULT_IMAGE,
@@ -145,7 +144,7 @@ const routeSeo: Record<string, Omit<SeoConfig, 'jsonLd' | 'canonical'>> = {
   '/about': {
     title: 'About Chrislene Terilus & Brave Bold Living | Faith, Resilience & Chronic Illness Support',
     description:
-      'Meet Chrislene Terilus and the story behind Brave Bold Living & Foundation, a faith-centered community supporting people living with Crohn’s, IBS, HS, and chronic illness.',
+      'Meet Chrislene Terilus and the story behind Brave Bold Living, a faith-centered community supporting people living with Crohn’s, IBS, HS, and chronic illness.',
     robots: DEFAULT_ROBOTS,
     type: 'website',
     image: `${SITE_URL}/chrislene-speaking.jpg`,
@@ -155,15 +154,6 @@ const routeSeo: Record<string, Omit<SeoConfig, 'jsonLd' | 'canonical'>> = {
     title: 'Brave Bold Living Blog | Faith, Healing & Chronic Illness Encouragement',
     description:
       'Read Brave Bold Living articles on faith, fearlessness, chronic illness, Crohn’s, IBS, HS, motherhood, growth, and living boldly through hard seasons.',
-    robots: DEFAULT_ROBOTS,
-    type: 'website',
-    image: DEFAULT_IMAGE,
-    imageAlt: DEFAULT_IMAGE_ALT,
-  },
-  '/foundation': {
-    title: 'The Brave Bold Foundation | Support for Crohn’s, IBS, HS & Chronic Illness',
-    description:
-      'Explore Brave Bold Foundation initiatives, chronic illness resources, and encouragement for people and families facing Crohn’s disease, IBS, hidradenitis suppurativa, lupus, and chronic illness.',
     robots: DEFAULT_ROBOTS,
     type: 'website',
     image: DEFAULT_IMAGE,
@@ -197,9 +187,9 @@ const routeSeo: Record<string, Omit<SeoConfig, 'jsonLd' | 'canonical'>> = {
     imageAlt: DEFAULT_IMAGE_ALT,
   },
   '/contact': {
-    title: 'Contact Brave Bold Living & Foundation',
+    title: 'Contact Brave Bold Living',
     description:
-      'Contact Brave Bold Living & Foundation for speaking, partnerships, foundation inquiries, services, events, and media inquiries.',
+      'Contact Brave Bold Living for speaking, partnerships, services, events, prayer, and media inquiries.',
     robots: DEFAULT_ROBOTS,
     type: 'website',
     image: DEFAULT_IMAGE,
@@ -312,7 +302,7 @@ export function getSeoForPath(pathname: string): SeoConfig {
 
   const config: Omit<SeoConfig, 'jsonLd'> = {
     title: 'Page Not Found | Brave Bold Living',
-    description: 'The Brave Bold Living page you requested could not be found. Explore the foundation, blog, services, events, shop, and contact pages.',
+    description: 'The Brave Bold Living page you requested could not be found. Explore the blog, services, events, shop, and contact pages.',
     canonical,
     robots: NOINDEX_ROBOTS,
     type: 'website',

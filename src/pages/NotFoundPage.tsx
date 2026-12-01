@@ -13,7 +13,7 @@ export const NotFoundPage: React.FC = () => {
         This page could not be found
       </h1>
       <p className="mt-5 max-w-2xl text-base leading-7 text-stone-600 sm:text-lg">
-        The link may have moved, but Brave Bold Living is still here with faith-filled encouragement, chronic illness resources, foundation support, events, and stories of courage.
+        The link may have moved, but Brave Bold Living is still here with faith-filled encouragement, chronic illness encouragement, events, and stories of courage.
       </p>
       <div className="mt-8 flex flex-col gap-3 sm:flex-row">
         <Link
@@ -24,10 +24,10 @@ export const NotFoundPage: React.FC = () => {
           Go home
         </Link>
         <Link
-          to="/foundation"
+          to="/blog"
           className="inline-flex items-center justify-center gap-2 rounded-full border border-brave-200 bg-white px-6 py-3 text-sm font-bold text-brave-800 shadow-soft-card transition hover:border-brave-300 hover:bg-brave-50"
         >
-          Explore the foundation
+          Read encouragement
           <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </div>

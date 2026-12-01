@@ -10,7 +10,7 @@ export const ContactPage: React.FC = () => {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
-  const [category, setCategory] = useState<'general' | 'foundation' | 'event_planning' | 'coaching' | 'speaking' | 'volunteer' | 'partnership'>('general');
+  const [category, setCategory] = useState<'general' | 'event_planning' | 'coaching' | 'speaking' | 'volunteer' | 'partnership'>('general');
   const [subject, setSubject] = useState('');
   const [message, setMessage] = useState('');
   const [submitted, setSubmitted] = useState(false);
@@ -51,7 +51,7 @@ export const ContactPage: React.FC = () => {
 
             <ScrollReveal direction="up" delay={250}>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed">
-                Whether you are looking to book an event, inquire about our foundation initiative, or simply need prayer and encouragement, our door is always open.
+                Whether you are looking to book an event, inquire about speaking or services, or simply need prayer and encouragement, our door is always open.
               </p>
             </ScrollReveal>
           </div>
@@ -101,8 +101,8 @@ export const ContactPage: React.FC = () => {
                       <Shield className="w-5 h-5" />
                     </div>
                     <div>
-                      <div className="font-bold text-stone-900">Foundation Branch</div>
-                      <div className="text-xs text-stone-600">Brave Bold Foundation</div>
+                      <div className="font-bold text-stone-900">Community Encouragement</div>
+                      <div className="text-xs text-stone-600">Brave Bold Living</div>
                       <div className="text-[11px] text-stone-500 mt-0.5">Supporting Crohn's, IBS, HS & Autoimmune</div>
                     </div>
                   </div>
@@ -207,11 +207,10 @@ export const ContactPage: React.FC = () => {
                           className="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 bg-white focus:ring-2 focus:ring-brave-400 focus:outline-none"
                         >
                           <option value="general">General Inquiry</option>
-                          <option value="foundation">Brave Bold Foundation & Autoimmune</option>
-                          <option value="event_planning">Event Planning (Terilco Events)</option>
+                                                    <option value="event_planning">Event Planning (Terilco Events)</option>
                           <option value="coaching">Etiquette & Empowerment Coaching</option>
                           <option value="speaking">Keynote Speaking & Media</option>
-                          <option value="volunteer">Volunteer & Care Packing</option>
+                          <option value="volunteer">Volunteer & Community Support</option>
                           <option value="partnership">Church & Corporate Partnership</option>
                         </select>
                       </div>

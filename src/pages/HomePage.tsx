@@ -8,7 +8,6 @@ import { AmbientFloatingButterflies } from '../components/common/AmbientFloating
 import {
   Sparkles,
   Heart,
-  Package,
   BookOpen,
   ArrowRight,
   ShieldCheck,
@@ -48,9 +47,7 @@ const INSPIRATIONAL_QUOTES = [
 
 export const HomePage: React.FC<{
   onOpenAssistant?: () => void;
-  onOpenDonate?: () => void;
-  onOpenBraveBox?: () => void;
-}> = ({ onOpenAssistant, onOpenDonate, onOpenBraveBox }) => {
+}> = ({ onOpenAssistant }) => {
   const { blogPosts, products, subscribeEmail, showToast } = useStore();
   const [quoteIndex, setQuoteIndex] = useState(0);
   const [newsletterEmail, setNewsletterEmail] = useState('');
@@ -115,26 +112,26 @@ export const HomePage: React.FC<{
               <ScrollReveal direction="up" delay={350}>
                 <div className="flex flex-wrap items-center justify-center md:justify-start gap-3.5 pt-2">
                   <Link
-                    to="/foundation"
+                    to="/about"
                     className="px-5 sm:px-6 py-3.5 rounded-2xl bg-gradient-to-r from-brave-700 to-brave-800 hover:from-brave-800 hover:to-brave-900 text-white font-bold text-xs sm:text-sm shadow-xl shadow-brave-700/20 flex items-center gap-2 transition-all hover:scale-[1.03] active:scale-[0.98] group"
                   >
                     <Heart className="w-4 h-4 text-sunshine-300 fill-sunshine-300 group-hover:scale-110 transition-transform" />
-                    <span>Brave Bold Foundation</span>
+                    <span>Meet Chrislene</span>
                   </Link>
-
-                  <button
-                    onClick={onOpenBraveBox}
-                    className="px-5 sm:px-6 py-3.5 rounded-2xl bg-gradient-to-r from-sunshine-400 to-sunshine-500 hover:from-sunshine-300 hover:to-sunshine-400 text-stone-950 font-bold text-xs sm:text-sm shadow-lg shadow-sunshine-500/25 flex items-center gap-2 transition-all hover:scale-[1.03] active:scale-[0.98]"
-                  >
-                    <Package className="w-4 h-4" />
-                    <span>Request a Brave Box™</span>
-                  </button>
 
                   <Link
                     to="/blog"
+                    className="px-5 sm:px-6 py-3.5 rounded-2xl bg-gradient-to-r from-sunshine-400 to-sunshine-500 hover:from-sunshine-300 hover:to-sunshine-400 text-stone-950 font-bold text-xs sm:text-sm shadow-lg shadow-sunshine-500/25 flex items-center gap-2 transition-all hover:scale-[1.03] active:scale-[0.98]"
+                  >
+                    <BookOpen className="w-4 h-4" />
+                    <span>Read The Blog</span>
+                  </Link>
+
+                  <Link
+                    to="/contact"
                     className="px-4 sm:px-5 py-3.5 rounded-2xl bg-white hover:bg-stone-50 text-stone-800 font-semibold text-xs sm:text-sm border border-stone-200 shadow-sm transition-all hover:border-brave-300"
                   >
-                    Read The Blog &rarr;
+                    Connect With Us &rarr;
                   </Link>
                 </div>
               </ScrollReveal>
@@ -244,11 +241,10 @@ export const HomePage: React.FC<{
         </ScrollReveal>
       </section>
 
-      {/* 3. Non-Profit Foundation Spotlight in Butterfly Petrol & Gold */}
+      {/* 3. Encouragement & Community Spotlight */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal direction="up" delay={150}>
           <div className="foundation-gradient text-white rounded-3xl p-8 sm:p-12 lg:p-16 shadow-2xl relative overflow-hidden border border-brave-700/50">
-            {/* Ambient gold butterfly in corner */}
             <div className="absolute top-6 right-8 opacity-40 hover:opacity-100 transition-opacity">
               <LiveButterfly size="sm" variant="gold" flying={true} />
             </div>
@@ -257,64 +253,64 @@ export const HomePage: React.FC<{
               <div className="md:col-span-7 space-y-5">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-brave-500/20 text-brave-300 text-xs font-bold uppercase tracking-wider border border-brave-400/30">
                   <ShieldCheck className="w-4 h-4 text-sunshine-400" />
-                  <span>Our Community-Impact Initiative</span>
+                  <span>Faith, Courage & Community</span>
                 </div>
 
                 <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight leading-tight">
-                  The Brave Bold Foundation
+                  Encouragement for the Journey
                 </h2>
 
                 <p className="text-stone-200 text-sm sm:text-base leading-relaxed">
-                  A dedicated community mission raising awareness and providing tangible assistance for individuals and families impacted by autoimmune diseases including <strong>Crohn's Disease</strong>, <strong>Hidradenitis Suppurativa (HS)</strong>, <strong>Irritable Bowel Syndrome (IBS)</strong>, and <strong>Lupus</strong>.
+                  Brave Bold Living shares faith-centered encouragement, honest stories, and practical hope for individuals and families impacted by autoimmune diseases including <strong>Crohn's Disease</strong>, <strong>Hidradenitis Suppurativa (HS)</strong>, <strong>Irritable Bowel Syndrome (IBS)</strong>, and <strong>Lupus</strong>.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
                   <div className="flex items-center gap-2 text-xs text-stone-200">
                     <CheckCircle2 className="w-4 h-4 text-sunshine-400 shrink-0" />
-                    <span>Brave Boxes™ Care Package Initiative</span>
+                    <span>Devotionals & Healing Stories</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs text-stone-200">
                     <CheckCircle2 className="w-4 h-4 text-sunshine-400 shrink-0" />
-                    <span>Copay Assistance Resource Guides</span>
+                    <span>Community Gatherings & Events</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs text-stone-200">
                     <CheckCircle2 className="w-4 h-4 text-sunshine-400 shrink-0" />
-                    <span>Faith Over Flare™ Support Initiative</span>
+                    <span>Faith Over Flare™ Encouragement</span>
                   </div>
                   <div className="flex items-center gap-2 text-xs text-stone-200">
                     <CheckCircle2 className="w-4 h-4 text-sunshine-400 shrink-0" />
-                    <span>Patient Resource Navigation</span>
+                    <span>Speaking, Services & Shop</span>
                   </div>
                 </div>
 
                 <div className="flex flex-wrap gap-4 pt-4">
                   <Link
-                    to="/foundation"
+                    to="/blog"
                     className="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-sunshine-400 to-sunshine-500 hover:from-sunshine-300 hover:to-sunshine-400 text-stone-950 font-bold text-xs uppercase tracking-wider shadow-lg shadow-sunshine-500/25 transition-all hover:scale-[1.03]"
                   >
-                    Explore Foundation Hub
+                    Read Encouragement
                   </Link>
-                  <button
-                    onClick={onOpenDonate}
+                  <Link
+                    to="/about"
                     className="px-6 py-3.5 rounded-2xl bg-brave-700 hover:bg-brave-600 text-white font-bold text-xs uppercase tracking-wider border border-brave-500/40 shadow-lg transition-all hover:scale-[1.03]"
                   >
-                    Donate & Sponsor a Box
-                  </button>
+                    Meet Chrislene
+                  </Link>
                 </div>
               </div>
 
               <div className="md:col-span-5 bg-white/10 backdrop-blur-md rounded-3xl p-6 border border-white/15 space-y-4 text-center hover-lift">
-                <Package className="w-12 h-12 text-sunshine-400 mx-auto animate-bounce" style={{ animationDuration: '3s' }} />
-                <h3 className="font-serif text-xl font-bold text-white">Know Someone in the Hospital or Flaring?</h3>
+                <Heart className="w-12 h-12 text-sunshine-400 mx-auto" />
+                <h3 className="font-serif text-xl font-bold text-white">Need Prayer or Encouragement?</h3>
                 <p className="text-xs text-stone-300 leading-relaxed">
-                  Nominate a loved one or request a free Brave Box™ filled with comforting blankets, gentle teas, soothing balms, and prayer devotionals.
+                  You do not have to walk through a hard health season alone. Reach out for prayer, speaking inquiries, services, or a kind word from the Brave Bold Living community.
                 </p>
-                <button
-                  onClick={onOpenBraveBox}
-                  className="w-full py-3 bg-white text-brave-950 hover:bg-sunshine-100 font-bold text-xs uppercase tracking-wider rounded-xl shadow transition-all hover:scale-102"
+                <Link
+                  to="/contact"
+                  className="block w-full py-3 bg-white text-brave-950 hover:bg-sunshine-100 font-bold text-xs uppercase tracking-wider rounded-xl shadow transition-all hover:scale-102"
                 >
-                  Send a Brave Box™
-                </button>
+                  Connect With Us
+                </Link>
               </div>
             </div>
           </div>
@@ -482,7 +478,7 @@ export const HomePage: React.FC<{
                 Ventures & Professional Services
               </h2>
               <p className="text-xs sm:text-sm text-stone-600">
-                Beyond the foundation, explore Chrislene's tailored offerings across luxury event design, certified safety training, and family concierge.
+                Explore Chrislene's tailored offerings across luxury event design, certified safety training, and family concierge.
               </p>
             </div>
           </ScrollReveal>

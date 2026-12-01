@@ -46,7 +46,7 @@ export const SocialMediaStreamWall: React.FC = () => {
             Follow the Journey & Daily Inspiration
           </h2>
           <p className="text-xs sm:text-sm text-stone-600 mt-1">
-            Real-time devotionals, behind-the-scenes Brave Box™ packing, and autoimmune wisdom from @braveboldliving.
+            Real-time devotionals, behind-the-scenes encouragement, and autoimmune wisdom from @braveboldliving.
           </p>
         </div>
 

@@ -58,7 +58,7 @@ export const ShopPage: React.FC = () => {
 
             <ScrollReveal direction="up" delay={250}>
               <p className="text-sm sm:text-base text-stone-700 leading-relaxed">
-                Motivational essentials designed to inspire courage, support your daily wellness routines, and bring hope. <em>A portion of all merchandise proceeds supports the Brave Bold Foundation.</em>
+                Motivational essentials designed to inspire courage, support your daily wellness routines, and bring hope.
               </p>
             </ScrollReveal>
           </div>

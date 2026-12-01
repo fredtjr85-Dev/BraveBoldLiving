@@ -16,7 +16,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
     commentsCount: 14,
     author: {
       name: "Chrislene Terilus",
-      role: "Founder, Brave Bold Living & Foundation",
+      role: "Founder, Brave Bold Living",
       avatar: "/chrislene-portrait.jpg"
     },
     content: `Some mornings, I wake up ready to conquer the day.
@@ -78,7 +78,7 @@ Even if you don’t share my faith, I believe this still stands true: you don’
     commentsCount: 9,
     author: {
       name: "Chrislene Terilus",
-      role: "Founder, Brave Bold Living & Foundation",
+      role: "Founder, Brave Bold Living",
       avatar: "/chrislene-portrait.jpg"
     },
     content: `## I Knew Instantly
@@ -149,7 +149,7 @@ This theme speaks to every vision and business God has given me. When I pray for
     commentsCount: 6,
     author: {
       name: "Chrislene Terilus",
-      role: "Founder, Brave Bold Living & Foundation",
+      role: "Founder, Brave Bold Living",
       avatar: "/chrislene-portrait.jpg"
     },
     content: `##### Spoiler: It's not when you think.
@@ -197,7 +197,7 @@ That’s the real danger—not in falling, but in deciding not to get back up. T
     commentsCount: 11,
     author: {
       name: "Chrislene Terilus",
-      role: "Founder, Brave Bold Living & Foundation",
+      role: "Founder, Brave Bold Living",
       avatar: "/chrislene-portrait.jpg"
     },
     content: `## Still soft-spoken. Still healing and still showing up as the real me.
@@ -235,7 +235,7 @@ I've been through a lot to become the version of me that's here today. Family st
     commentsCount: 5,
     author: {
       name: "Chrislene Terilus",
-      role: "Founder, Brave Bold Living & Foundation",
+      role: "Founder, Brave Bold Living",
       avatar: "/chrislene-portrait.jpg"
     },
     content: `### How God Uses Our Struggles to Shape Our Wings
@@ -279,7 +279,7 @@ Remember: God is working in the dark, preparing your wings. You were never meant
     commentsCount: 18,
     author: {
       name: "Chrislene Terilus",
-      role: "Founder, Brave Bold Living & Foundation",
+      role: "Founder, Brave Bold Living",
       avatar: "/chrislene-portrait.jpg"
     },
     content: `## Your Safe Space to Grow, Heal & Step Boldly Into Who God Created You to Be!
@@ -323,7 +323,7 @@ God continues to remind me: You don’t have to be fearless to live boldly. You 
     commentsCount: 8,
     author: {
       name: "Chrislene Terilus",
-      role: "Founder, Brave Bold Living & Foundation",
+      role: "Founder, Brave Bold Living",
       avatar: "/chrislene-portrait.jpg"
     },
     content: `## A heartfelt reflection on the women who mothered me, the power of legacy, and the brave love that shapes generations.

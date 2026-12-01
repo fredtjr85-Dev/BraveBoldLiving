@@ -1,12 +1,10 @@
 import React, { useState } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { StoreProvider } from './context/StoreContext';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
 import { CartDrawer } from './components/shop/CartDrawer';
 import { VisitorAIAssistant } from './components/ai/VisitorAIAssistant';
-import { BraveBoxModal } from './components/foundation/BraveBoxModal';
-import { DonationModal } from './components/foundation/DonationModal';
 import { ToastContainer } from './components/common/Toast';
 import { RouteSeo } from './components/seo/RouteSeo';
 
@@ -14,7 +12,6 @@ import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { BlogPage } from './pages/BlogPage';
 import { BlogPostDetail } from './pages/BlogPostDetail';
-import { FoundationPage } from './pages/FoundationPage';
 import { ServicesPage } from './pages/ServicesPage';
 import { ShopPage } from './pages/ShopPage';
 import { EventsPage } from './pages/EventsPage';
@@ -25,8 +22,6 @@ import { Sparkles } from 'lucide-react';
 
 const AppContent: React.FC = () => {
   const [isAssistantOpen, setIsAssistantOpen] = useState(false);
-  const [isDonateOpen, setIsDonateOpen] = useState(false);
-  const [isBraveBoxOpen, setIsBraveBoxOpen] = useState(false);
   const location = useLocation();
 
   const isAdminRoute = location.pathname.startsWith('/admin');
@@ -35,10 +30,7 @@ const AppContent: React.FC = () => {
     <div className="min-h-screen flex flex-col justify-between">
       <RouteSeo />
       {!isAdminRoute && (
-        <Navbar
-          onOpenAssistant={() => setIsAssistantOpen(true)}
-          onOpenDonate={() => setIsDonateOpen(true)}
-        />
+        <Navbar onOpenAssistant={() => setIsAssistantOpen(true)} />
       )}
 
       <main className="flex-1">
@@ -46,33 +38,18 @@ const AppContent: React.FC = () => {
           <Route
             path="/"
             element={
-              <HomePage
-                onOpenAssistant={() => setIsAssistantOpen(true)}
-                onOpenDonate={() => setIsDonateOpen(true)}
-                onOpenBraveBox={() => setIsBraveBoxOpen(true)}
-              />
+              <HomePage onOpenAssistant={() => setIsAssistantOpen(true)} />
             }
           />
           <Route
             path="/about"
             element={
-              <AboutPage
-                onOpenBraveBox={() => setIsBraveBoxOpen(true)}
-                onOpenDonate={() => setIsDonateOpen(true)}
-              />
+              <AboutPage />
             }
           />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:slug" element={<BlogPostDetail />} />
-          <Route
-            path="/foundation"
-            element={
-              <FoundationPage
-                onOpenBraveBox={() => setIsBraveBoxOpen(true)}
-                onOpenDonate={() => setIsDonateOpen(true)}
-              />
-            }
-          />
+          <Route path="/foundation" element={<Navigate to="/about" replace />} />
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/shop" element={<ShopPage />} />
           <Route path="/events" element={<EventsPage />} />
@@ -101,22 +78,6 @@ const AppContent: React.FC = () => {
       <VisitorAIAssistant
         isOpen={isAssistantOpen}
         onClose={() => setIsAssistantOpen(false)}
-        onOpenBraveBox={() => {
-          setIsAssistantOpen(false);
-          setIsBraveBoxOpen(true);
-        }}
-        onOpenDonate={() => {
-          setIsAssistantOpen(false);
-          setIsDonateOpen(true);
-        }}
-      />
-      <BraveBoxModal
-        isOpen={isBraveBoxOpen}
-        onClose={() => setIsBraveBoxOpen(false)}
-      />
-      <DonationModal
-        isOpen={isDonateOpen}
-        onClose={() => setIsDonateOpen(false)}
       />
       <ToastContainer />
     </div>

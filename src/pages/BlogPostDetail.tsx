@@ -306,7 +306,7 @@ export const BlogPostDetail: React.FC = () => {
               </div>
               <h3 className="font-serif text-xl font-bold text-stone-900">{post.author.name}</h3>
               <p className="text-xs text-stone-600 leading-relaxed max-w-xl">
-                Chrislene is the founder of Brave Bold Living and the Brave Bold Foundation. A Crohn's survivor, entrepreneur, and mother committed to reminding you that in your quietness, you roar.
+                Chrislene is the founder of Brave Bold Living. A Crohn's survivor, entrepreneur, and mother committed to reminding you that in your quietness, you roar.
               </p>
             </div>
             <div className="shrink-0 hidden sm:block">

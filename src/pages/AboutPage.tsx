@@ -19,10 +19,7 @@ import { LiveButterfly } from '../components/common/LiveButterfly';
 import { ScrollReveal } from '../components/common/ScrollReveal';
 import { AmbientFloatingButterflies } from '../components/common/AmbientFloatingButterflies';
 
-export const AboutPage: React.FC<{
-  onOpenBraveBox?: () => void;
-  onOpenDonate?: () => void;
-}> = ({ onOpenBraveBox, onOpenDonate }) => {
+export const AboutPage: React.FC = () => {
   return (
     <div className="space-y-20 pb-24 overflow-hidden">
       {/* 1. Hero Header with Real Portrait Photo */}
@@ -53,17 +50,17 @@ export const AboutPage: React.FC<{
 
               <ScrollReveal direction="up" delay={350}>
                 <p className="text-sm sm:text-base text-stone-700 leading-relaxed">
-                  Chrislene is the visionary founder behind <strong>Brave Bold Living</strong> and the <strong>Brave Bold Foundation</strong>. Diagnosed with Crohn's disease, she understands intimately what it means to wrestle with chronic pain, fatigue, and uncertainty—yet choose boldness, grace, and relentless faith each morning.
+                  Chrislene is the visionary founder behind <strong>Brave Bold Living</strong>. Diagnosed with Crohn's disease, she understands intimately what it means to wrestle with chronic pain, fatigue, and uncertainty—yet choose boldness, grace, and relentless faith each morning.
                 </p>
               </ScrollReveal>
 
               <ScrollReveal direction="up" delay={450}>
                 <div className="flex flex-wrap gap-3 pt-2">
                   <Link
-                    to="/foundation"
+                    to="/contact"
                     className="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-brave-700 to-brave-800 hover:from-brave-800 hover:to-brave-900 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-brave-700/20 transition-all hover:scale-[1.03]"
                   >
-                    Brave Bold Foundation
+                    Connect With Chrislene
                   </Link>
                   <Link
                     to="/blog"
@@ -124,7 +121,7 @@ export const AboutPage: React.FC<{
                 Instead, sitting in hospital rooms with her Bible open, she discovered a divine truth: <em>courage isn't the absence of symptoms—it's the presence of God's unshakable peace in the midst of them.</em>
               </p>
               <p>
-                That revelation became the catalyst for <strong>Brave Bold Living</strong>—a lifestyle brand, supportive community, and community-impact foundation initiative reminding men, women, and mothers that they were <strong>Born to Fly 🦋</strong>.
+                That revelation became the catalyst for <strong>Brave Bold Living</strong>—a lifestyle brand and supportive community reminding men, women, and mothers that they were <strong>Born to Fly 🦋</strong>.
               </p>
             </div>
 
@@ -233,11 +230,11 @@ export const AboutPage: React.FC<{
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {[
             {
-              title: "The Brave Bold Foundation",
-              tag: "Community-Impact Initiative",
-              desc: "Encouragement, autoimmune education (Crohn's, HS, IBS), and resource navigation for patients and families.",
+              title: "Brave Bold Living Community",
+              tag: "Faith & Encouragement",
+              desc: "Devotionals, honest stories, and encouragement for patients and families navigating Crohn's, HS, IBS, and chronic illness.",
               icon: "🛡️",
-              link: "/foundation"
+              link: "/blog"
             },
             {
               title: "Terilco Events & Design",
@@ -306,17 +303,17 @@ export const AboutPage: React.FC<{
                 Walk This Brave Journey With Us
               </h3>
               <p className="text-xs sm:text-sm text-stone-300 max-w-md leading-relaxed">
-                Whether you need prayer, care packages, or event expertise, Chrislene and her team are here to serve.
+                Whether you need prayer, encouragement, or event expertise, Chrislene and her team are here to serve.
               </p>
             </div>
 
             <div className="flex flex-wrap gap-3">
-              <button
-                onClick={onOpenBraveBox}
+              <Link
+                to="/blog"
                 className="px-6 py-3.5 rounded-xl bg-gradient-to-r from-sunshine-400 to-sunshine-500 hover:from-sunshine-300 hover:to-sunshine-400 text-stone-950 font-bold text-xs uppercase tracking-wider shadow transition-all hover:scale-103"
               >
-                Request a Brave Box™
-              </button>
+                Read Encouragement
+              </Link>
               <Link
                 to="/contact"
                 className="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs uppercase tracking-wider border border-white/20 transition-all hover:scale-103"

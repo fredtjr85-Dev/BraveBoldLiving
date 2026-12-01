@@ -95,16 +95,7 @@ export class AITrendEngine {
       images: [trend.suggestedMockupUrl],
       features: trend.features,
       podProvider: trend.recommendedVendor.toLowerCase().includes('printful') ? 'printful' : 'printify',
-      channelLinks: {
-        tiktokShop: trend.salesChannels.includes('TikTok Shop') ? 'https://shop.tiktok.com/view/product/bbl-live' : undefined,
-        amazon: trend.salesChannels.includes('Amazon') ? 'https://www.amazon.com/braveboldliving' : undefined,
-        shopify: trend.salesChannels.includes('Shopify') ? 'https://brave-bold-living.myshopify.com' : undefined,
-        zeffy: trend.salesChannels.includes('Zeffy') ? 'https://www.zeffy.com/en-US/ticketing/brave-bold-merch' : undefined,
-        etsy: trend.salesChannels.includes('Etsy') ? 'https://www.etsy.com/shop/BraveBoldLivingShop' : undefined,
-        walmart: trend.salesChannels.includes('Walmart') ? 'https://www.walmart.com/seller/braveboldliving' : undefined,
-        ebay: trend.salesChannels.includes('eBay') ? 'https://www.ebay.com/usr/braveboldliving' : undefined,
-        temu: trend.salesChannels.includes('Temu') ? 'https://www.temu.com/seller-bbl' : undefined
-      }
+      channelLinks: {}
     };
   }
 }

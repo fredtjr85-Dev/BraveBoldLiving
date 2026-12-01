@@ -3,25 +3,20 @@ import { Link, useLocation } from 'react-router-dom';
 import { useStore } from '../../context/StoreContext';
 import { LiveButterfly } from '../common/LiveButterfly';
 import {
-  Heart,
   ShoppingBag,
   Menu,
   X,
   Sparkles,
-  Shield,
   BookOpen,
   Calendar,
-  ChevronDown
 } from 'lucide-react';
 
 interface NavbarProps {
   onOpenAssistant: () => void;
-  onOpenDonate: () => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant, onOpenDonate }) => {
+export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [foundationDropdownOpen, setFoundationDropdownOpen] = useState(false);
   const location = useLocation();
   const { cart, setIsCartOpen } = useStore();
 
@@ -35,18 +30,18 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant, onOpenDonate })
       <div className="bg-gradient-to-r from-brave-950 via-brave-900 to-brave-950 text-white text-xs py-2 px-4 text-center border-b border-brave-700/50 flex items-center justify-center gap-2 relative overflow-hidden">
         <span className="inline-flex items-center gap-1.5 font-semibold text-sunshine-300">
           <Sparkles className="w-3.5 h-3.5 animate-pulse text-sunshine-400" />
-          <span>Brave Bold Foundation</span>
+          <span>Brave Bold Living</span>
         </span>
         <span className="hidden sm:inline text-brave-300">|</span>
         <span className="hidden sm:inline text-stone-200">
           Encouragement and resources for people navigating chronic illness.
         </span>
-        <button
-          onClick={onOpenDonate}
+        <Link
+          to="/blog"
           className="ml-2 font-bold text-sunshine-400 hover:text-sunshine-300 underline text-[11px]"
         >
-          Support the Mission &rarr;
-        </button>
+          Read Encouragement &rarr;
+        </Link>
       </div>
 
       {/* Main Navbar */}
@@ -93,52 +88,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant, onOpenDonate })
           >
             About Chrislene
           </Link>
-
-          {/* Foundation Dropdown */}
-          <div
-            className="relative"
-            onMouseEnter={() => setFoundationDropdownOpen(true)}
-            onMouseLeave={() => setFoundationDropdownOpen(false)}
-          >
-            <Link
-              to="/foundation"
-              className={`px-2.5 lg:px-3 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1 ${
-                isActive('/foundation')
-                  ? 'text-brave-900 bg-brave-100/70 shadow-sm'
-                  : 'text-stone-700 hover:text-brave-900 hover:bg-stone-50'
-              }`}
-            >
-              <Shield className="w-3.5 h-3.5 text-brave-600" />
-              <span>Foundation</span>
-              <ChevronDown className="w-3 h-3 text-stone-400" />
-            </Link>
-
-            {foundationDropdownOpen && (
-              <div className="absolute top-full left-0 w-72 bg-white rounded-2xl shadow-2xl border border-brave-100 p-2 space-y-1 animate-in fade-in-50 zoom-in-95 duration-150 z-50">
-                <Link
-                  to="/foundation"
-                  className="block p-2.5 rounded-xl hover:bg-brave-50 transition-colors"
-                >
-                  <div className="font-serif font-bold text-xs text-brave-950">The Brave Bold Foundation</div>
-                  <div className="text-[11px] text-stone-500">Chronic illness support initiative</div>
-                </Link>
-                <Link
-                  to="/foundation#autoimmune-resources"
-                  className="block p-2.5 rounded-xl hover:bg-brave-50 transition-colors"
-                >
-                  <div className="font-bold text-xs text-stone-800">Autoimmune Navigators</div>
-                  <div className="text-[11px] text-stone-500">Crohn's, HS, IBS & Lupus Clinical Guides</div>
-                </Link>
-                <Link
-                  to="/foundation#financial-aid"
-                  className="block p-2.5 rounded-xl hover:bg-brave-50 transition-colors"
-                >
-                  <div className="font-bold text-xs text-stone-800">Copay Grants & Patient Assistance</div>
-                  <div className="text-[11px] text-stone-500">Verified medication subsidies & helplines</div>
-                </Link>
-              </div>
-            )}
-          </div>
 
           <Link
             to="/blog"
@@ -227,15 +176,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant, onOpenDonate })
             )}
           </button>
 
-          {/* Donate Button */}
-          <button
-            onClick={onOpenDonate}
-            className="hidden sm:flex items-center gap-1.5 px-3.5 lg:px-4 py-2.5 rounded-xl bg-gradient-to-r from-brave-700 to-brave-800 hover:from-brave-800 hover:to-brave-900 text-white font-bold text-xs shadow-md shadow-brave-700/20 transition-all hover:scale-[1.03] active:scale-[0.98]"
-          >
-            <Heart className="w-3.5 h-3.5 fill-sunshine-300 text-sunshine-300" />
-            <span>Donate</span>
-          </button>
-
           {/* Mobile Hamburger Trigger (Only on screens < 768px) */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -264,14 +204,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant, onOpenDonate })
               className="p-3 rounded-xl bg-stone-50 hover:bg-brave-50 text-xs font-bold text-stone-900"
             >
               About Chrislene
-            </Link>
-            <Link
-              to="/foundation"
-              onClick={() => setMobileMenuOpen(false)}
-              className="p-3 rounded-xl bg-brave-50 text-brave-900 text-xs font-bold flex items-center gap-1"
-            >
-              <Shield className="w-3.5 h-3.5 text-brave-700" />
-              <span>Foundation</span>
             </Link>
             <Link
               to="/blog"
@@ -313,21 +245,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant, onOpenDonate })
           </div>
 
           <div className="pt-3 border-t border-stone-100 flex gap-2">
-            <button
-              onClick={() => {
-                setMobileMenuOpen(false);
-                onOpenDonate();
-              }}
-              className="flex-1 py-3 rounded-xl bg-brave-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow"
-            >
-              <Heart className="w-3.5 h-3.5 fill-sunshine-300 text-sunshine-300" />
-              <span>Donate to Foundation</span>
-            </button>
-
             <Link
               to="/admin"
               onClick={() => setMobileMenuOpen(false)}
-              className="px-4 py-3 rounded-xl bg-stone-900 text-white font-bold text-xs flex items-center justify-center"
+              className="flex-1 py-3 rounded-xl bg-stone-900 text-white font-bold text-xs flex items-center justify-center"
             >
               Admin Portal
             </Link>

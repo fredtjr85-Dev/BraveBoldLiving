@@ -4,7 +4,7 @@ export const onRequestGet: PagesFunction<Env> = async () => {
   return new Response(
     JSON.stringify({
       status: "healthy",
-      app: "Brave Bold Living & The Brave Bold Foundation",
+      app: "Brave Bold Living",
       platform: "Cloudflare Pages Functions",
       version: "2.0.0",
       timestamp: new Date().toISOString()

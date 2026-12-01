@@ -17,12 +17,12 @@ export const AIService = {
     if (apiKey) {
       try {
         const prompt = `
-You are "Brave Guide", the compassionate AI Health & Life Companion for Brave Bold Living and the Brave Bold Foundation (founded by Chrislene Terilus, a Crohn's warrior, woman of faith, and entrepreneur).
+You are "Brave Guide", the compassionate AI Health & Life Companion for Brave Bold Living (founded by Chrislene Terilus, a Crohn's warrior, woman of faith, and entrepreneur).
 
 Context & Mission:
 - Provide empathetic, practical, and faith-encouraging support for individuals and families dealing with chronic illness (especially Crohn's Disease, Irritable Bowel Syndrome - IBS, Hidradenitis Suppurativa - HS, Lupus, and invisible autoimmune conditions).
 - Share practical lifestyle adjustments (rest pacing, low-FODMAP/anti-inflammatory dietary mindfulness, hospital bag essentials, emotional wellness).
-- Guide users to foundation resources: Brave Boxes™ care packages, Faith Over Flare™ support circles, PAN Foundation / HealthWell copay grants, and the IBD/HS patient networks.
+- Guide users to Brave Bold Living blog reflections, community gatherings, contact/prayer support, PAN Foundation / HealthWell copay grants, and the IBD/HS patient networks.
 - Include a loving, brief reminder that your guidance is supportive and educational, not formal medical advice.
 - Mode: ${mode}
 - User Query: ${userMessage}
@@ -50,35 +50,37 @@ Context & Mission:
 
     if (lower.includes('crohn') || lower.includes('ibd') || lower.includes('gut') || lower.includes('bowel')) {
       return {
-        text: `💛 **Navigating Crohn's & IBD with Courage & Grace:**\n\nLiving with Crohn's is a physical, emotional, and spiritual journey. As our founder Chrislene says, *"Limitation doesn't mean failure—it means adjustment."*\n\nHere are practical steps and verified resources to help you right now:\n\n1. **Flare-Up Care Protocol:**\n   - Focus on gentle hydration (electrolyte solutions, bone broth, coconut water).\n   - Adopt a short-term low-residue/bland diet during acute inflammation (steamed root vegetables, lean proteins, pureed soups).\n   - Track your symptom patterns and bowel frequency to share with your gastroenterologist.\n\n2. **Financial & Copay Assistance:**\n   - **PAN Foundation & HealthWell Foundation:** Provide direct grant funds for biologic medications (like Humira, Stelara, Skyrizi, Entyvio).\n   - **Crohn's & Colitis IBD Help Center:** Call **1-888-MY-GUT-PAIN** for free 1-on-1 guidance.\n\n3. **Brave Bold Living Support:**\n   - You can learn about the **Brave Boxes™** initiative on our foundation page.\n   - Explore **Faith Over Flare™** support resources.\n\n*Reminder: This is educational and supportive guidance. Always consult your gastroenterologist for personalized medical care.*`,
+        text: `💛 **Navigating Crohn's & IBD with Courage & Grace:**\n\nLiving with Crohn's is a physical, emotional, and spiritual journey. As our founder Chrislene says, *"Limitation doesn't mean failure—it means adjustment."*\n\nHere are practical steps and verified resources to help you right now:\n\n1. **Flare-Up Care Protocol:**\n   - Focus on gentle hydration (electrolyte solutions, bone broth, coconut water).\n   - Adopt a short-term low-residue/bland diet during acute inflammation (steamed root vegetables, lean proteins, pureed soups).\n   - Track your symptom patterns and bowel frequency to share with your gastroenterologist.\n\n2. **Financial & Copay Assistance:**\n   - **PAN Foundation & HealthWell Foundation:** Provide direct grant funds for biologic medications (like Humira, Stelara, Skyrizi, Entyvio).\n   - **Crohn's & Colitis IBD Help Center:** Call **1-888-MY-GUT-PAIN** for free 1-on-1 guidance.\n\n3. **Brave Bold Living Support:**\n   - Read **Brave Bold Living** blog reflections for faith-filled encouragement.\n   - Explore **Faith Over Flare™** support resources.\n\n*Reminder: This is educational and supportive guidance. Always consult your gastroenterologist for personalized medical care.*`,
         source: 'builtin'
       };
     }
 
     if (lower.includes('hs') || lower.includes('hidradenitis') || lower.includes('skin') || lower.includes('boil') || lower.includes('abscess')) {
       return {
-        text: `🌿 **Compassionate Support for Hidradenitis Suppurativa (HS):**\n\nHidradenitis Suppurativa can feel deeply isolating and painful, but you are not alone, and this disease is not your fault.\n\n**Key Management & Relief Insights:**\n1. **Wound Care & Friction Reduction:**\n   - Wear seamless, breathable, moisture-wicking bamboo or soft cotton garments.\n   - Use non-adherent silicone-bordered foam dressings to protect tender areas without tearing healing skin.\n   - Consider gentle, dermatologist-approved antibacterial washes (like 4% Chlorhexidine/Hibiclens or Benzoyl Peroxide) if tolerated.\n\n2. **Vetted HS Advocacy Organizations:**\n   - **HS Foundation (hs-foundation.org):** Offers an HS clinic locator and a peer Buddy Program.\n   - **HS Connect (hsconnect.org):** Weekly virtual peer support groups and mental health webinars.\n   - **Hope for HS (hopeforhs.org):** Dedicated in-person & online support circles.\n\n3. **Get Encouragement Today:**\n   - You can request a **Brave Box™** packed with comfort items, soothing care items, and personal notes of prayer from Chrislene!\n\n*You are strong, worthy of care, and your body is fighting for you. Take it one gentle step at a time.*`,
+        text: `🌿 **Compassionate Support for Hidradenitis Suppurativa (HS):**\n\nHidradenitis Suppurativa can feel deeply isolating and painful, but you are not alone, and this disease is not your fault.\n\n**Key Management & Relief Insights:**\n1. **Wound Care & Friction Reduction:**\n   - Wear seamless, breathable, moisture-wicking bamboo or soft cotton garments.\n   - Use non-adherent silicone-bordered foam dressings to protect tender areas without tearing healing skin.\n   - Consider gentle, dermatologist-approved antibacterial washes (like 4% Chlorhexidine/Hibiclens or Benzoyl Peroxide) if tolerated.\n\n2. **Vetted HS Advocacy Organizations:**\n   - **HS Foundation (hs-foundation.org):** Offers an HS clinic locator and a peer Buddy Program.\n   - **HS Connect (hsconnect.org):** Weekly virtual peer support groups and mental health webinars.\n   - **Hope for HS (hopeforhs.org):** Dedicated in-person & online support circles.\n\n3. **Get Encouragement Today:**\n   - Read Brave Bold Living encouragement and reach out through the contact page for prayer support.\n\n*You are strong, worthy of care, and your body is fighting for you. Take it one gentle step at a time.*`,
         source: 'builtin'
       };
     }
 
     if (lower.includes('ibs') || lower.includes('bloat') || lower.includes('fodmap') || lower.includes('stomach')) {
       return {
-        text: `🌸 **Managing IBS & Calming the Gut-Brain Connection:**\n\nIrritable Bowel Syndrome affects millions, and because of the strong nerve connection between the gut and brain, stress and flare-ups often go hand-in-hand.\n\n**Helpful Strategies:**\n- **Structured Low FODMAP Exploration:** Developed by Monash University to pinpoint specific fermentable carbohydrates that trigger bloating and pain.\n- **Vagus Nerve & Nervous System Reset:** Practice 5-minute diaphragmatic belly breathing or gut-directed hypnotherapy (via apps like Nerva) before meals.\n- **IFFGD Resources:** Explore **aboutIBS.org** for symptom diaries and specialized GI dietitian locators.\n\nWould you like guidance on requesting a Brave Box care package or exploring our wellness journals?`,
+        text: `🌸 **Managing IBS & Calming the Gut-Brain Connection:**\n\nIrritable Bowel Syndrome affects millions, and because of the strong nerve connection between the gut and brain, stress and flare-ups often go hand-in-hand.\n\n**Helpful Strategies:**\n- **Structured Low FODMAP Exploration:** Developed by Monash University to pinpoint specific fermentable carbohydrates that trigger bloating and pain.\n- **Vagus Nerve & Nervous System Reset:** Practice 5-minute diaphragmatic belly breathing or gut-directed hypnotherapy (via apps like Nerva) before meals.\n- **IFFGD Resources:** Explore **aboutIBS.org** for symptom diaries and specialized GI dietitian locators.\n\nWould you like guidance on exploring our wellness journals or reading encouragement for gut-brain support?`,
         source: 'builtin'
       };
     }
 
     if (lower.includes('grant') || lower.includes('money') || lower.includes('financial') || lower.includes('copay') || lower.includes('insurance') || lower.includes('afford')) {
       return {
-        text: `💳 **Autoimmune Financial Aid & Copay Assistance Directory:**\n\nMedical expenses and biologic copays should never stand between you and healing. Here are assistance funds to explore:\n\n1. **Patient Access Network (PAN) Foundation:** Direct grants for out-of-pocket prescription costs (panfoundation.org / 1-866-316-7263).\n2. **HealthWell Foundation:** Covers copays, pediatric treatments, and insurance deductibles (healthwellfoundation.org / 1-800-675-8416).\n3. **Patient Advocate Foundation (PAF Co-Pay Relief):** Financial aid + free 1-on-1 case managers to help appeal insurance denials (copays.org).\n4. **NeedyMeds:** National database of drug manufacturer patient assistance programs (needymeds.org).\n\nCheck out the full **Assistance Directory** on our Brave Bold Foundation page for one-click access!`,
+        text: `💳 **Autoimmune Financial Aid & Copay Assistance Directory:**\n\nMedical expenses and biologic copays should never stand between you and healing. Here are assistance funds to explore:\n\n1. **Patient Access Network (PAN) Foundation:** Direct grants for out-of-pocket prescription costs (panfoundation.org / 1-866-316-7263).\n2. **HealthWell Foundation:** Covers copays, pediatric treatments, and insurance deductibles (healthwellfoundation.org / 1-800-675-8416).\n3. **Patient Advocate Foundation (PAF Co-Pay Relief):** Financial aid + free 1-on-1 case managers to help appeal insurance denials (copays.org).\n4. **NeedyMeds:** National database of drug manufacturer patient assistance programs (needymeds.org).\n\nPlease confirm current eligibility and fund status directly with each organization before applying.`,
         source: 'builtin'
       };
     }
 
     if (lower.includes('brave box') || lower.includes('care package') || lower.includes('box') || lower.includes('package')) {
       return {
-        text: `🎁 **Brave Boxes™ — Tangible Hope in a Box!**\n\nOur signature Brave Boxes™ are curated care packages sent to warriors fighting chronic illness, recovering from surgery, or walking through painful health seasons.\n\n**What's Inside?**\n- Inspirational Guided Journals & Devotionals\n- Ultra-plush comfort throw blankets\n- Calming organic herbal teas & stainless travel drinkware\n- Handwritten personal prayers and encouragement cards\n- Resource guides & emergency flare toolkits\n\n👉 **How to apply:** Click on the **Brave Bold Foundation** menu and select *"Request a Brave Box"*. Availability depends on current resources and program status.`,
+        text: `Care package requests are not open through the website right now.
+
+You can still find encouragement through the Brave Bold Living blog, community gatherings, and the contact page for prayer support. If you need medication or copay help, explore PAN Foundation, HealthWell Foundation, Patient Advocate Foundation, or NeedyMeds directly and confirm current eligibility with each organization.`,
         source: 'builtin'
       };
     }
@@ -92,7 +94,7 @@ Context & Mission:
 
     // Default friendly response
     return {
-      text: `Hello and welcome to **Brave Bold Living**! 💛\n\nI’m your **Brave Guide AI Companion**. I am here to help you:\n\n- 🩺 **Navigate Autoimmune Conditions:** Insights, flare coping strategies, and vetted resources for Crohn's, IBS, HS (Hidradenitis Suppurativa), Lupus, and chronic pain.\n- 🎁 **Request a Brave Box™:** Learn about our care packages for warriors in treatment.\n- 💳 **Find Financial Assistance:** Connect with copay relief grants (PAN Foundation, HealthWell, PAF).\n- 📖 **Explore Faith & Stories:** Read Chrislene's blog reflections, daily devotionals, or find products in our shop.\n\nHow can I support and encourage you today?`,
+      text: `Hello and welcome to **Brave Bold Living**! 💛\n\nI’m your **Brave Guide AI Companion**. I am here to help you:\n\n- 🩺 **Navigate Autoimmune Conditions:** Insights, flare coping strategies, and vetted resources for Crohn's, IBS, HS (Hidradenitis Suppurativa), Lupus, and chronic pain.\n- 📖 **Find Encouragement:** Read blog reflections and connect for prayer support.\n- 💳 **Find Financial Assistance:** Connect with copay relief grants (PAN Foundation, HealthWell, PAF).\n- 📖 **Explore Faith & Stories:** Read Chrislene's blog reflections, daily devotionals, or find products in our shop.\n\nHow can I support and encourage you today?`,
       source: 'builtin'
     };
   },
@@ -164,18 +166,18 @@ In those quiet, agonizing waiting rooms of life, fear whispers: *“You’ve bee
     if (action === 'crm_reply') {
       return `Dear ${data.name || 'Friend'},
 
-Thank you so much for reaching out to Brave Bold Living and the Brave Bold Foundation! It is such a blessing to connect with you.
+Thank you so much for reaching out to Brave Bold Living! It is such a blessing to connect with you.
 
 Regarding your note about "${data.subject || 'your inquiry'}":
 We have received your message with great care. Whether you are walking through a difficult health season, seeking guidance, or inquiring about partnering with our programs, please know that you are deeply valued.
 
-Our team is currently reviewing the details and will follow up with you within 24 to 48 business hours with next steps. In the meantime, please feel free to explore our foundation resources and daily blog reflections at braveboldliving.com.
+Our team is currently reviewing the details and will follow up with you within 24 to 48 business hours with next steps. In the meantime, please feel free to explore our daily blog reflections at braveboldliving.com.
 
 May God bless you with courage, peace, and strength today!
 
 Warmly and boldly in Christ,
 Chrislene Terilus & The Brave Bold Team
-Founder, Brave Bold Living | Brave Bold Foundation
+Founder, Brave Bold Living
 braveboldliving@gmail.com | 646-319-8847`;
     }
 

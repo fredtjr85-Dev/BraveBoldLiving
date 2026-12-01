@@ -9,21 +9,21 @@ export const INITIAL_EVENTS: EventItem[] = [
     location: 'Virtual via Zoom (Global)',
     isVirtual: true,
     speaker: 'Chrislene Terilus',
-    category: 'Foundation Support',
+    category: 'Community Support',
     attendeesCount: 0,
     description: 'A community gathering focused on navigating the gut-brain axis, managing chronic fatigue, and drawing upon spiritual resilience when flare-ups arise.'
   },
   {
     id: 'event-2',
-    title: 'Brave Boxes™ Community Assembly & Packing Day',
+    title: 'Brave Bold Living Community Meet & Greet',
     date: '2026-10-03',
     time: '10:00 AM - 2:00 PM EST',
     location: 'Community location to be announced',
     isVirtual: false,
-    speaker: 'Brave Bold Foundation Team',
+    speaker: 'Brave Bold Living Team',
     category: 'Volunteer Outreach',
     attendeesCount: 0,
-    description: 'A community packing concept focused on assembling care packages with journals, comfort items, prayer cards, and wellness kits.'
+    description: 'A community gathering focused on encouragement, prayer, shared stories, and practical hope for chronic illness warriors and families.'
   },
   {
     id: 'event-3',

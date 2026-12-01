@@ -15,29 +15,25 @@ import {
 interface VisitorAIAssistantProps {
   isOpen: boolean;
   onClose: () => void;
-  onOpenBraveBox?: () => void;
-  onOpenDonate?: () => void;
 }
 
 const PRESET_PROMPTS = [
   "How to manage a Crohn's flare-up?",
   "What is Hidradenitis Suppurativa (HS)?",
-  "How can I request a Brave Box™?",
+  "Where can I find encouragement today?",
   "Are there financial grants for biologics/medications?",
   "I am feeling discouraged today, pray with me."
 ];
 
 export const VisitorAIAssistant: React.FC<VisitorAIAssistantProps> = ({
   isOpen,
-  onClose,
-  onOpenBraveBox,
-  onOpenDonate
+  onClose
 }) => {
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       id: 'welcome',
       role: 'assistant',
-      content: `Hello and welcome! 💛 I am your **Brave Guide AI Companion**.\n\nWhether you are managing **Crohn’s, IBS, Hidradenitis Suppurativa (HS)**, looking for **resource information**, needing prayer and encouragement, or exploring **Brave Boxes™**, I'm here to support you.\n\nHow can I walk alongside you today?`,
+      content: `Hello and welcome! 💛 I am your **Brave Guide AI Companion**.\n\nWhether you are managing **Crohn’s, IBS, Hidradenitis Suppurativa (HS)**, looking for **resource information**, needing prayer and encouragement, or exploring **Brave Bold Living stories and events**, I'm here to support you.\n\nHow can I walk alongside you today?`,
       timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
     }
   ]);
@@ -150,7 +146,7 @@ export const VisitorAIAssistant: React.FC<VisitorAIAssistantProps> = ({
           }`}
         >
           <BookOpen className="w-3.5 h-3.5 text-brave-600" />
-          <span>Foundation</span>
+          <span>General</span>
         </button>
       </div>
 
