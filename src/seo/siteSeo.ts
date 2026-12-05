@@ -159,6 +159,15 @@ const routeSeo: Record<string, Omit<SeoConfig, 'jsonLd' | 'canonical'>> = {
     image: DEFAULT_IMAGE,
     imageAlt: DEFAULT_IMAGE_ALT,
   },
+  '/foundation': {
+    title: 'Brave Bold Foundation | Chronic Illness Resources & Community Support',
+    description:
+      'Explore the Brave Bold Foundation, a Florida not-for-profit corporation building chronic-illness encouragement, autoimmune resource guides, assistance navigation, and community support. Federal 501(c)(3) approval is in progress.',
+    robots: DEFAULT_ROBOTS,
+    type: 'website',
+    image: DEFAULT_IMAGE,
+    imageAlt: DEFAULT_IMAGE_ALT,
+  },
   '/services': {
     title: 'Brave Bold Living Services | Events, Etiquette, CPR/BLS & Care Support',
     description:

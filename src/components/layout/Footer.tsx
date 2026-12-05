@@ -84,6 +84,11 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/foundation" className="hover:text-sunshine-300 transition-colors">
+                  Brave Bold Foundation
+                </Link>
+              </li>
+              <li>
                 <Link to="/events" className="hover:text-sunshine-300 transition-colors">
                   Community Gatherings
                 </Link>
@@ -113,6 +118,11 @@ export const Footer: React.FC = () => {
               <li>
                 <Link to="/blog" className="hover:text-sunshine-300 transition-colors">
                   Blog & Devotionals
+                </Link>
+              </li>
+              <li>
+                <Link to="/foundation" className="hover:text-sunshine-300 transition-colors">
+                  Foundation Resources
                 </Link>
               </li>
               <li>

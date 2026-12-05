@@ -48,12 +48,13 @@ export interface AutoimmuneCondition {
 export interface AssistanceResource {
   id: string;
   title: string;
-  category: 'financial' | 'advocacy' | 'support_group' | 'clinical_trial' | 'nutrition';
+  category: 'financial' | 'advocacy' | 'support_group' | 'clinical_trial' | 'nutrition' | 'medical' | 'newly_diagnosed' | 'pre_diagnosis' | 'family' | 'mental_health' | 'work_rights' | 'local_help';
   organization: string;
   description: string;
   url: string;
   coverageTypes: string[];
   phone?: string;
+  address?: string;
   highlight?: boolean;
 }
 
@@ -105,6 +106,7 @@ export interface CRMInquiry {
   name: string;
   email: string;
   phone?: string;
+  address?: string;
   subject: string;
   category: 'general' | 'foundation' | 'event_planning' | 'coaching' | 'speaking' | 'volunteer' | 'partnership';
   message: string;

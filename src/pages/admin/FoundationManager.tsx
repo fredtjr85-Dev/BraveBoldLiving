@@ -10,7 +10,7 @@ export const FoundationManager: React.FC = () => {
 
   // Form State
   const [title, setTitle] = useState('');
-  const [category, setCategory] = useState<'financial' | 'advocacy' | 'support_group' | 'clinical_trial' | 'nutrition'>('financial');
+  const [category, setCategory] = useState<AssistanceResource['category']>('financial');
   const [organization, setOrganization] = useState('');
   const [description, setDescription] = useState('');
   const [url, setUrl] = useState('');

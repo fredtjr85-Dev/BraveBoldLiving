@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { StoreProvider } from './context/StoreContext';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
@@ -12,6 +12,7 @@ import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { BlogPage } from './pages/BlogPage';
 import { BlogPostDetail } from './pages/BlogPostDetail';
+import { FoundationPage } from './pages/FoundationPage';
 import { ServicesPage } from './pages/ServicesPage';
 import { ShopPage } from './pages/ShopPage';
 import { EventsPage } from './pages/EventsPage';
@@ -49,7 +50,7 @@ const AppContent: React.FC = () => {
           />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:slug" element={<BlogPostDetail />} />
-          <Route path="/foundation" element={<Navigate to="/about" replace />} />
+          <Route path="/foundation" element={<FoundationPage />} />
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/shop" element={<ShopPage />} />
           <Route path="/events" element={<EventsPage />} />

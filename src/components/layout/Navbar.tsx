@@ -102,6 +102,17 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant }) => {
           </Link>
 
           <Link
+            to="/foundation"
+            className={`px-2.5 lg:px-3 py-2 rounded-xl text-xs font-bold transition-all whitespace-nowrap ${
+              isActive('/foundation')
+                ? 'text-brave-900 bg-brave-100/70 shadow-sm'
+                : 'text-stone-700 hover:text-brave-900 hover:bg-stone-50'
+            }`}
+          >
+            Foundation
+          </Link>
+
+          <Link
             to="/services"
             className={`px-2.5 lg:px-3 py-2 rounded-xl text-xs font-bold transition-all ${
               isActive('/services')
@@ -212,6 +223,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant }) => {
             >
               <BookOpen className="w-3.5 h-3.5 text-brave-700" />
               <span>Blog & Faith</span>
+            </Link>
+            <Link
+              to="/foundation"
+              onClick={() => setMobileMenuOpen(false)}
+              className="p-3 rounded-xl bg-stone-50 hover:bg-brave-50 text-xs font-bold text-stone-900"
+            >
+              Foundation
             </Link>
             <Link
               to="/services"
