@@ -32,6 +32,7 @@ import { ServicesManager } from './ServicesManager';
 import { WebsiteSettingsManager } from './WebsiteSettingsManager';
 import { MediaCenterManager } from './MediaCenterManager';
 import { AdminAICopilot } from '../../components/ai/AdminAICopilot';
+import { BRAVE_BOLD_LIVING_BUTTERFLY_LOGO_DATA_URI } from '../../assets/braveLogoData';
 
 export const AdminLayout: React.FC = () => {
   const {
@@ -107,7 +108,7 @@ export const AdminLayout: React.FC = () => {
       <div className="min-h-[80vh] flex items-center justify-center p-4">
         <div className="bg-white rounded-3xl p-8 sm:p-12 shadow-2xl border border-stone-200 max-w-md w-full text-center space-y-6 animate-in zoom-in-95 duration-200">
           <div className="relative w-20 h-20 rounded-3xl bg-white p-2 border border-brave-200/80 flex items-center justify-center mx-auto shadow-xl">
-            <img src="/logo.png" alt="Brave Bold Living" className="w-full h-full object-contain" />
+            <img src={BRAVE_BOLD_LIVING_BUTTERFLY_LOGO_DATA_URI} alt="Brave Bold Living butterfly logo" className="w-full h-full object-contain" />
             <div className="absolute -bottom-1 -right-1 w-7 h-7 rounded-full bg-stone-900 text-white flex items-center justify-center shadow-md">
               <Lock className="w-3.5 h-3.5 text-sunshine-400" />
             </div>
@@ -332,7 +333,7 @@ export const AdminLayout: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <Link to="/" className="w-9 h-9 rounded-xl bg-white p-1 flex items-center justify-center border border-stone-700 shadow-sm overflow-hidden group">
-              <img src="/logo.png" alt="Brave Bold Living" className="w-full h-full object-contain group-hover:scale-105 transition-transform" />
+              <img src={BRAVE_BOLD_LIVING_BUTTERFLY_LOGO_DATA_URI} alt="Brave Bold Living butterfly logo" className="w-full h-full object-contain group-hover:scale-105 transition-transform" />
             </Link>
             <div>
               <div className="font-serif font-bold text-sm text-white flex items-center gap-2">

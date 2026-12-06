@@ -2,7 +2,7 @@ import { INITIAL_BLOG_POSTS } from '../data/blogs';
 
 export const SITE_URL = 'https://braveboldliving.com';
 export const SITE_NAME = 'Brave Bold Living';
-export const DEFAULT_IMAGE = `${SITE_URL}/logo.png`;
+export const DEFAULT_IMAGE = `${SITE_URL}/logo.svg`;
 export const DEFAULT_IMAGE_ALT = 'Brave Bold Living logo';
 export const DEFAULT_ROBOTS = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 export const NOINDEX_ROBOTS = 'noindex, follow';

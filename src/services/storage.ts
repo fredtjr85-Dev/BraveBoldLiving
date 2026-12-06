@@ -587,7 +587,7 @@ const INITIAL_MEDIA_ITEMS: MediaItem[] = [
   {
     id: 'm-logo',
     name: 'Brave Bold Living Official Emblem & Badge Logo',
-    url: '/logo.png',
+    url: '/logo.svg',
     category: 'Brand',
     type: 'image',
     altText: 'Brave Bold Living Official Butterfly Logo in Teal & Gold',

@@ -15,6 +15,7 @@ import {
 import { LiveButterfly } from '../components/common/LiveButterfly';
 import { ScrollReveal } from '../components/common/ScrollReveal';
 import { AmbientFloatingButterflies } from '../components/common/AmbientFloatingButterflies';
+import { BRAVE_BOLD_LIVING_BUTTERFLY_LOGO_DATA_URI } from '../assets/braveLogoData';
 import {
   Shield,
   Heart,
@@ -101,7 +102,7 @@ export const FoundationPage: React.FC = () => {
             <div className="md:col-span-4 flex justify-center md:justify-end">
               <ScrollReveal direction="zoom" delay={200}>
                 <div className="relative p-8 rounded-3xl bg-white/10 backdrop-blur-md border border-white/20 shadow-2xl flex flex-col items-center text-center space-y-3 hover-lift">
-                  <div className="w-24 h-24 flex items-center justify-center"><LiveButterfly size="lg" variant="gold" flying={true} interactive={true} /></div>
+                  <div className="w-28 h-24 rounded-3xl bg-white p-2 flex items-center justify-center overflow-hidden"><img src={BRAVE_BOLD_LIVING_BUTTERFLY_LOGO_DATA_URI} alt="Brave Bold butterfly logo" className="w-full h-full object-contain" /></div>
                   <div className="font-serif font-bold text-lg text-white">Living Faith Over Flare</div>
                   <p className="text-xs text-stone-300">Symbol of transformation, courage, and renewed hope.</p>
                 </div>

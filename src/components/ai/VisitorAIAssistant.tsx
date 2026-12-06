@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { AIService } from '../../services/aiService';
 import { ChatMessage } from '../../types';
+import { BRAVE_BOLD_LIVING_BUTTERFLY_LOGO_DATA_URI } from '../../assets/braveLogoData';
 import {
   Sparkles,
   X,
@@ -94,7 +95,7 @@ export const VisitorAIAssistant: React.FC<VisitorAIAssistantProps> = ({
         <div className="flex items-center gap-3">
           <div className="w-11 h-11 rounded-2xl bg-white p-0.5 border border-brave-300 flex items-center justify-center shadow-glow-teal overflow-hidden">
             <img
-              src="/logo.png"
+              src={BRAVE_BOLD_LIVING_BUTTERFLY_LOGO_DATA_URI}
               alt="Brave Guide AI"
               className="w-full h-full object-contain"
             />

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useStore } from '../../context/StoreContext';
+import { BRAVE_BOLD_LIVING_FULL_LOGO_DATA_URI } from '../../assets/braveLogoData';
 import {
   Heart,
   Mail,
@@ -32,22 +33,17 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12">
           {/* Col 1: Brand & Butterfly Logo (4 cols) */}
           <div className="lg:col-span-4 space-y-4">
-            <Link to="/" className="flex items-center gap-3">
-              <div className="w-14 h-14 rounded-2xl bg-white p-1 border border-brave-300 flex items-center justify-center shadow-glow-teal overflow-hidden">
+            <Link to="/" className="block max-w-xs">
+              <span className="block rounded-3xl bg-white p-3 border border-brave-300 shadow-glow-teal overflow-hidden">
                 <img
-                  src="/logo.png"
-                  alt="Brave Bold Living"
-                  className="w-full h-full object-contain"
+                  src={BRAVE_BOLD_LIVING_FULL_LOGO_DATA_URI}
+                  alt="Brave Bold Living logo"
+                  className="w-full h-auto object-contain"
                 />
-              </div>
-              <div>
-                <span className="font-serif font-bold text-xl tracking-tight text-white block">
-                  Brave Bold <span className="text-sunshine-400 font-sans font-semibold">Living</span>
-                </span>
-                <span className="text-[11px] text-brave-300 font-medium tracking-wide">
-                  Faith • Strength • Wellness
-                </span>
-              </div>
+              </span>
+              <span className="mt-2 block text-[11px] text-brave-300 font-medium tracking-wide">
+                Faith • Strength • Wellness
+              </span>
             </Link>
 
             <p className="text-xs sm:text-sm text-stone-300 leading-relaxed">

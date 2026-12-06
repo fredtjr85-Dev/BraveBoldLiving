@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useStore } from '../../context/StoreContext';
 import { LiveButterfly } from '../common/LiveButterfly';
+import { BRAVE_BOLD_LIVING_BUTTERFLY_LOGO_DATA_URI } from '../../assets/braveLogoData';
 import {
   ShoppingBag,
   Menu,
@@ -49,7 +50,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenAssistant }) => {
         {/* Brand Logo with LIVE FLUTTERING BUTTERFLY */}
         <Link to="/" className="flex items-center gap-3 group">
           <div className="relative w-12 h-12 flex items-center justify-center rounded-2xl bg-white border border-brave-200/80 p-1 group-hover:shadow-glow-teal transition-all duration-300 group-hover:border-brave-400 overflow-hidden shadow-sm">
-            <img src="/logo.png" alt="Brave Bold Living Logo" className="w-full h-full object-contain group-hover:scale-105 transition-transform" />
+            <img src={BRAVE_BOLD_LIVING_BUTTERFLY_LOGO_DATA_URI} alt="Brave Bold Living butterfly logo" className="w-full h-full object-contain group-hover:scale-105 transition-transform" />
             <div className="absolute -top-1 -right-1 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity">
               <LiveButterfly size="xs" variant="teal" flying={true} interactive={false} showTrail={false} />
             </div>
