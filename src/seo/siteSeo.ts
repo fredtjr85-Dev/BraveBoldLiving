@@ -169,9 +169,9 @@ const routeSeo: Record<string, Omit<SeoConfig, 'jsonLd' | 'canonical'>> = {
     imageAlt: DEFAULT_IMAGE_ALT,
   },
   '/services': {
-    title: 'Brave Bold Living Services | Events, Etiquette, CPR/BLS & Care Support',
+    title: 'Brave Bold Living Services | Events, Etiquette, CPR/BLS, Care Support & Terilco Intake',
     description:
-      'Book Brave Bold Living services including event planning, modern etiquette coaching, CPR/BLS and bloodborne pathogens certification, and Mine2Yours concierge care support.',
+      'Book Brave Bold Living services including event planning, modern etiquette coaching, CPR/BLS and bloodborne pathogens certification, Mine2Yours concierge care support, and start a separate Terilco Services intake for tax, immigration/USCIS, document translation, and forms help.',
     robots: DEFAULT_ROBOTS,
     type: 'website',
     image: DEFAULT_IMAGE,
