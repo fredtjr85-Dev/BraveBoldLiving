@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useStore } from '../context/StoreContext';
 import { INITIAL_SERVICES } from '../data/services';
 import { ServiceItem } from '../types';
+import { TERILCO_LOGO_DATA_URI } from '../assets/terilcoLogoData';
 import { LiveButterfly } from '../components/common/LiveButterfly';
 import { ScrollReveal } from '../components/common/ScrollReveal';
 import { AmbientFloatingButterflies } from '../components/common/AmbientFloatingButterflies';
@@ -220,6 +221,7 @@ export const ServicesPage: React.FC = () => {
                 <Briefcase className="w-3.5 h-3.5" />
                 <span>Separate Service</span>
               </div>
+              <img src={TERILCO_LOGO_DATA_URI} alt="Terilco Services LLC logo" className="w-44 h-44 object-contain rounded-3xl border border-white/10 bg-black shadow-2xl" />
               <div className="space-y-3">
                 <h2 className="font-serif text-3xl sm:text-4xl font-bold leading-tight">Terilco Services Client Intake</h2>
                 <p className="text-sm text-stone-300 leading-relaxed">
