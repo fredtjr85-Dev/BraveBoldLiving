@@ -182,13 +182,13 @@ export const ServicesPage: React.FC = () => {
               <div className="space-y-3">
                 <h2 className="font-serif text-3xl sm:text-4xl font-bold leading-tight">Terilco Services — Tax, Immigration Forms & Translation</h2>
                 <p className="text-sm text-stone-300 leading-relaxed">
-                  Terilco Services LLC is a separate business from Brave Bold Living. Tax preparation from $129 (priced by the form), immigration form preparation, and certified translation — in English, Kreyòl Ayisyen, Français, and Español. Free 15-minute consultation.
+                  Terilco Services LLC is a separate business from Brave Bold Living. Tax preparation from $150 (priced by the form), immigration form preparation, and certified translation — in English, Kreyòl Ayisyen, Français, and Español. Free 15-minute consultation.
                 </p>
               </div>
               <div className="space-y-3 text-sm">
                 <div className="flex gap-3 p-4 rounded-2xl bg-white/5 border border-white/10">
                   <Landmark className="w-5 h-5 text-sunshine-300 shrink-0" />
-                  <div><strong className="block">Tax Services</strong><span className="text-stone-300">From $129 for a simple return, priced by the form. Price in writing before work starts.</span></div>
+                  <div><strong className="block">Tax Services</strong><span className="text-stone-300">From $150 for a simple return, priced by the form. Price in writing before work starts.</span></div>
                 </div>
                 <div className="flex gap-3 p-4 rounded-2xl bg-white/5 border border-white/10">
                   <FileText className="w-5 h-5 text-sunshine-300 shrink-0" />
@@ -211,7 +211,7 @@ export const ServicesPage: React.FC = () => {
                 <p className="text-sm text-stone-500 mt-1">Free 15-minute consultation. See full pricing first, then start your intake online in your language.</p>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
-                <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200"><strong className="block">Tax preparation</strong><span className="text-stone-600">From $129, priced by the form</span></div>
+                <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200"><strong className="block">Tax preparation</strong><span className="text-stone-600">From $150, priced by the form</span></div>
                 <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200"><strong className="block">Immigration forms</strong><span className="text-stone-600">Clerical preparation; USCIS fees separate</span></div>
                 <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200"><strong className="block">Certified translation</strong><span className="text-stone-600">$25/page with certificate</span></div>
                 <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200"><strong className="block">Languages</strong><span className="text-stone-600">English · Kreyòl Ayisyen · Français · Español</span></div>
