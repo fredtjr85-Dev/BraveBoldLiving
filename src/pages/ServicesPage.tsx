@@ -217,10 +217,10 @@ export const ServicesPage: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200"><strong className="block">Languages</strong><span className="text-stone-600">English · Kreyòl Ayisyen · Français · Español</span></div>
               </div>
               <div className="flex flex-col sm:flex-row gap-3">
-                <a href="https://terilco-services.fredtjr85.workers.dev/intake" target="_blank" rel="noreferrer" className="inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl bg-stone-950 hover:bg-stone-800 text-white text-xs font-bold shadow">
+                <a href="https://terilco.com/intake" target="_blank" rel="noreferrer" className="inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl bg-stone-950 hover:bg-stone-800 text-white text-xs font-bold shadow">
                   <FileText className="w-4 h-4" /> Start Terilco Intake
                 </a>
-                <a href="https://terilco-services.fredtjr85.workers.dev/pricing" target="_blank" rel="noreferrer" className="inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-800 text-xs font-bold">
+                <a href="https://terilco.com/pricing" target="_blank" rel="noreferrer" className="inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-800 text-xs font-bold">
                   See Terilco Pricing <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
