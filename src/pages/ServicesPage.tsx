@@ -36,17 +36,6 @@ export const ServicesPage: React.FC = () => {
   const [notes, setNotes] = useState('');
   const [bookingConfirmed, setBookingConfirmed] = useState(false);
 
-  // Terilco Services intake state
-  const [intakeName, setIntakeName] = useState('');
-  const [intakeEmail, setIntakeEmail] = useState('');
-  const [intakePhone, setIntakePhone] = useState('');
-  const [intakeLanguage, setIntakeLanguage] = useState('English');
-  const [intakeService, setIntakeService] = useState('Tax Services');
-  const [intakeMessage, setIntakeMessage] = useState('');
-  const [intakeConsent, setIntakeConsent] = useState(false);
-  const [intakeError, setIntakeError] = useState('');
-  const [intakeMailto, setIntakeMailto] = useState('');
-  const [intakeSummary, setIntakeSummary] = useState('');
 
   const handleOpenBooking = (srv: ServiceItem) => {
     setSelectedService(srv);
@@ -72,38 +61,6 @@ export const ServicesPage: React.FC = () => {
     setBookingConfirmed(true);
   };
 
-  const handleTerilcoIntakeSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!intakeEmail.trim() && !intakePhone.trim()) {
-      setIntakeError('Please add an email address, a phone number, or both so Terilco Services can reply.');
-      return;
-    }
-    if (!intakeConsent) {
-      setIntakeError('Please confirm that Terilco Services may contact you about this intake.');
-      return;
-    }
-
-    const summary = [
-      'Terilco Services Client Intake',
-      '',
-      `Name: ${intakeName}`,
-      `Email: ${intakeEmail || 'Not provided'}`,
-      `Phone: ${intakePhone || 'Not provided'}`,
-      `Preferred language: ${intakeLanguage}`,
-      `Service needed: ${intakeService}`,
-      '',
-      'How can Terilco Services help?',
-      intakeMessage || 'Not provided',
-      '',
-      'Consent: Yes, Terilco Services may contact me about this intake by email, phone, or text.',
-      'Source: Brave Bold Living Services page'
-    ].join('\n');
-
-    const subject = `Terilco Services Client Intake — ${intakeService}`;
-    setIntakeSummary(summary);
-    setIntakeMailto(`mailto:terilcoservices@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(summary)}`);
-    setIntakeError('');
-  };
 
   return (
     <div className="space-y-16 pb-24 overflow-hidden">
@@ -223,105 +180,56 @@ export const ServicesPage: React.FC = () => {
               </div>
               <img src={TERILCO_LOGO_DATA_URI} alt="Terilco Services LLC logo" className="w-44 h-44 object-contain rounded-3xl border border-white/10 bg-black shadow-2xl" />
               <div className="space-y-3">
-                <h2 className="font-serif text-3xl sm:text-4xl font-bold leading-tight">Terilco Services Client Intake</h2>
+                <h2 className="font-serif text-3xl sm:text-4xl font-bold leading-tight">Terilco Services — Tax, Immigration Forms & Translation</h2>
                 <p className="text-sm text-stone-300 leading-relaxed">
-                  Terilco Services is separate from Brave Bold Living. Use this intake for tax services, immigration/USCIS application help, document translation, and related forms.
+                  Terilco Services LLC is a separate business from Brave Bold Living. Tax preparation from $129 (priced by the form), immigration form preparation, and certified translation — in English, Kreyòl Ayisyen, Français, and Español. Free 15-minute consultation.
                 </p>
               </div>
               <div className="space-y-3 text-sm">
                 <div className="flex gap-3 p-4 rounded-2xl bg-white/5 border border-white/10">
                   <Landmark className="w-5 h-5 text-sunshine-300 shrink-0" />
-                  <div><strong className="block">Tax Services</strong><span className="text-stone-300">Client tax preparation intake and document checklist.</span></div>
+                  <div><strong className="block">Tax Services</strong><span className="text-stone-300">From $129 for a simple return, priced by the form. Price in writing before work starts.</span></div>
                 </div>
                 <div className="flex gap-3 p-4 rounded-2xl bg-white/5 border border-white/10">
                   <FileText className="w-5 h-5 text-sunshine-300 shrink-0" />
-                  <div><strong className="block">Immigration / USCIS</strong><span className="text-stone-300">Application preparation, case tracking, and update forwarding.</span></div>
+                  <div><strong className="block">Immigration / USCIS</strong><span className="text-stone-300">Clerical form preparation. Terilco's price is for clerical work only — USCIS government fees are separate and paid to USCIS.</span></div>
                 </div>
                 <div className="flex gap-3 p-4 rounded-2xl bg-white/5 border border-white/10">
                   <Languages className="w-5 h-5 text-sunshine-300 shrink-0" />
-                  <div><strong className="block">Document Translation</strong><span className="text-stone-300">English, Kreyòl Ayisyen, Français, and Español intake support.</span></div>
+                  <div><strong className="block">Document Translation</strong><span className="text-stone-300">Certified translation $25/page. English, Kreyòl Ayisyen, Français, Español.</span></div>
                 </div>
               </div>
               <div className="flex gap-3 text-xs text-stone-300 leading-relaxed">
                 <ShieldCheck className="w-4 h-4 text-brave-300 shrink-0 mt-0.5" />
-                <p>Please do not upload sensitive documents on this page. After Terilco Services reviews your intake, you will receive secure upload instructions.</p>
+                <p>Terilco Services is not a law firm and does not give legal advice. Please do not send sensitive documents until Terilco gives you secure upload instructions.</p>
               </div>
             </div>
 
-            <div className="lg:col-span-7 bg-white text-stone-900 p-8 sm:p-10">
-              {intakeMailto ? (
-                <div className="space-y-5">
-                  <div className="flex items-center gap-3">
-                    <div className="w-11 h-11 rounded-2xl bg-brave-50 text-brave-700 flex items-center justify-center"><CheckCircle2 className="w-6 h-6" /></div>
-                    <div>
-                      <h3 className="font-serif text-2xl font-bold">Your intake is ready to send</h3>
-                      <p className="text-xs text-stone-500">Open the email draft and press send so Terilco Services receives the notification.</p>
-                    </div>
-                  </div>
-                  <pre className="whitespace-pre-wrap text-xs leading-relaxed bg-stone-50 border border-stone-200 rounded-2xl p-4 max-h-72 overflow-auto">{intakeSummary}</pre>
-                  <div className="flex flex-col sm:flex-row gap-3">
-                    <a href={intakeMailto} className="inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl bg-brave-700 hover:bg-brave-800 text-white text-xs font-bold shadow">
-                      <Mail className="w-4 h-4" /> Open Email to Send Intake
-                    </a>
-                    <button type="button" onClick={() => navigator.clipboard?.writeText(intakeSummary)} className="inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-800 text-xs font-bold">
-                      Copy Intake Summary
-                    </button>
-                  </div>
-                </div>
-              ) : (
-                <form onSubmit={handleTerilcoIntakeSubmit} className="space-y-4 text-xs">
-                  <div>
-                    <h3 className="font-serif text-2xl font-bold">Start Client Intake</h3>
-                    <p className="text-stone-500 mt-1">Choose your service and preferred language. Email and phone are optional, but please provide at least one.</p>
-                  </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block font-semibold text-stone-700 mb-1">Full Name *</label>
-                      <input required value={intakeName} onChange={e => setIntakeName(e.target.value)} placeholder="Your full name" className="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:ring-2 focus:ring-brave-400 focus:outline-none" />
-                    </div>
-                    <div>
-                      <label className="block font-semibold text-stone-700 mb-1">Preferred Language *</label>
-                      <select value={intakeLanguage} onChange={e => setIntakeLanguage(e.target.value)} className="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 bg-white focus:ring-2 focus:ring-brave-400 focus:outline-none">
-                        <option>English</option>
-                        <option>Kreyòl Ayisyen</option>
-                        <option>Français</option>
-                        <option>Español</option>
-                      </select>
-                    </div>
-                    <div>
-                      <label className="block font-semibold text-stone-700 mb-1">Email Address</label>
-                      <input type="email" value={intakeEmail} onChange={e => setIntakeEmail(e.target.value)} placeholder="you@example.com" className="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:ring-2 focus:ring-brave-400 focus:outline-none" />
-                    </div>
-                    <div>
-                      <label className="block font-semibold text-stone-700 mb-1">Phone Number</label>
-                      <input type="tel" value={intakePhone} onChange={e => setIntakePhone(e.target.value)} placeholder="(555) 000-0000" className="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:ring-2 focus:ring-brave-400 focus:outline-none" />
-                    </div>
-                  </div>
-                  <div>
-                    <label className="block font-semibold text-stone-700 mb-1">Service Needed *</label>
-                    <select value={intakeService} onChange={e => setIntakeService(e.target.value)} className="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 bg-white focus:ring-2 focus:ring-brave-400 focus:outline-none">
-                      <option>Tax Services</option>
-                      <option>Immigration / USCIS</option>
-                      <option>Document Translation</option>
-                      <option>Forms & Documents</option>
-                      <option>Other Services</option>
-                    </select>
-                  </div>
-                  <div>
-                    <label className="block font-semibold text-stone-700 mb-1">How can Terilco Services help?</label>
-                    <textarea rows={4} value={intakeMessage} onChange={e => setIntakeMessage(e.target.value)} placeholder="Briefly describe what you need. Please do not include document numbers or sensitive details here." className="w-full px-3.5 py-2.5 rounded-xl border border-stone-300 focus:ring-2 focus:ring-brave-400 focus:outline-none" />
-                  </div>
-                  <label className="flex items-start gap-2 text-stone-600 leading-relaxed">
-                    <input type="checkbox" checked={intakeConsent} onChange={e => setIntakeConsent(e.target.checked)} className="mt-0.5" />
-                    <span>Terilco Services may contact me about this intake by email, phone, or text.</span>
-                  </label>
-                  {intakeError && <div className="p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 font-semibold">{intakeError}</div>}
-                  <button type="submit" className="w-full py-3.5 bg-brave-700 hover:bg-brave-800 text-white font-bold text-xs uppercase tracking-wider rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
-                    <Mail className="w-4 h-4" /> Prepare Intake Notification
-                  </button>
-                  <div className="flex items-center gap-2 text-[11px] text-stone-500"><Phone className="w-3.5 h-3.5" /> Intake notifications go to terilcoservices@gmail.com.</div>
-                </form>
-              )}
+            <div className="lg:col-span-7 bg-white text-stone-900 p-8 sm:p-10 space-y-6">
+              <div>
+                <h3 className="font-serif text-2xl font-bold">Start with Terilco Services</h3>
+                <p className="text-sm text-stone-500 mt-1">Free 15-minute consultation. See full pricing first, then start your intake online in your language.</p>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200"><strong className="block">Tax preparation</strong><span className="text-stone-600">From $129, priced by the form</span></div>
+                <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200"><strong className="block">Immigration forms</strong><span className="text-stone-600">Clerical preparation; USCIS fees separate</span></div>
+                <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200"><strong className="block">Certified translation</strong><span className="text-stone-600">$25/page with certificate</span></div>
+                <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200"><strong className="block">Languages</strong><span className="text-stone-600">English · Kreyòl Ayisyen · Français · Español</span></div>
+              </div>
+              <div className="flex flex-col sm:flex-row gap-3">
+                <a href="https://terilco-services.fredtjr85.workers.dev/intake" target="_blank" rel="noreferrer" className="inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl bg-stone-950 hover:bg-stone-800 text-white text-xs font-bold shadow">
+                  <FileText className="w-4 h-4" /> Start Terilco Intake
+                </a>
+                <a href="https://terilco-services.fredtjr85.workers.dev/pricing" target="_blank" rel="noreferrer" className="inline-flex justify-center items-center gap-2 px-5 py-3 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-800 text-xs font-bold">
+                  See Terilco Pricing <ArrowRight className="w-4 h-4" />
+                </a>
+              </div>
+              <div className="space-y-2 text-xs text-stone-500">
+                <div className="flex items-center gap-2"><Mail className="w-3.5 h-3.5" /> <a href="mailto:terilcoservices@gmail.com" className="underline">terilcoservices@gmail.com</a></div>
+                <div className="flex items-center gap-2"><Phone className="w-3.5 h-3.5" /> <a href="tel:+15613512904" className="underline">561-351-2904</a></div>
+                <p>Terilco Services LLC is separate from Brave Bold Living. Immigration prices are for clerical preparation only; USCIS government fees are separate, paid to USCIS, and not included. Terilco is not a law firm and does not give legal advice.</p>
+              </div>
+
             </div>
           </div>
         </div>
