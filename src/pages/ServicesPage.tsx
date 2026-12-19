@@ -14,7 +14,7 @@ import {
   ArrowRight,
   X,
   Mail,
-  Phone,
+  MessageCircle,
   ShieldCheck,
   Languages,
   FileText,
@@ -226,7 +226,7 @@ export const ServicesPage: React.FC = () => {
               </div>
               <div className="space-y-2 text-xs text-stone-500">
                 <div className="flex items-center gap-2"><Mail className="w-3.5 h-3.5" /> <a href="mailto:terilcoservices@gmail.com" className="underline">terilcoservices@gmail.com</a></div>
-                <div className="flex items-center gap-2"><Phone className="w-3.5 h-3.5" /> <a href="tel:+15613512904" className="underline">561-351-2904</a></div>
+                <div className="flex items-center gap-2"><MessageCircle className="w-3.5 h-3.5" /> <a href="https://wa.me/15613512904" target="_blank" rel="noreferrer" className="underline">Chat on WhatsApp</a></div>
                 <p>Terilco Services LLC is separate from Brave Bold Living. Immigration prices are for clerical preparation only; USCIS government fees are separate, paid to USCIS, and not included. Terilco is not a law firm and does not give legal advice.</p>
               </div>
 
