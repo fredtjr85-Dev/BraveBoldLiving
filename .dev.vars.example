@@ -1,0 +1,2 @@
+# Copy to .env / .dev.vars locally. Never commit real values.
+# Add required variable names here with empty placeholders only.
